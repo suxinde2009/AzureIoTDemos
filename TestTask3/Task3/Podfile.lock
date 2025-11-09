@@ -1,0 +1,31 @@
+PODS:
+  - AzureIoTuMqtt (1.10.0):
+    - AzureIoTUtility (= 1.10.0)
+    - AzureMacroUtils (= 1.4.0)
+    - AzureuMockC (= 1.4.0)
+  - AzureIoTUtility (1.10.0):
+    - AzureMacroUtils (= 1.4.0)
+    - AzureuMockC (= 1.4.0)
+  - AzureMacroUtils (1.4.0)
+  - AzureuMockC (1.4.0):
+    - AzureMacroUtils (= 1.4.0)
+
+DEPENDENCIES:
+  - AzureIoTuMqtt
+
+SPEC REPOS:
+  trunk:
+    - AzureIoTuMqtt
+    - AzureIoTUtility
+    - AzureMacroUtils
+    - AzureuMockC
+
+SPEC CHECKSUMS:
+  AzureIoTuMqtt: 80c7351d32ea82f35e8b0189d2b2e779ca7a3527
+  AzureIoTUtility: 2250cdf4c8a3903af472af92c2ef8c5d4a57cfc6
+  AzureMacroUtils: 430d0f0a43baff6504f5254e9cb7e21f868443b4
+  AzureuMockC: fcecbb3d7e454e5c4c8a501ce33c332ab83e43d0
+
+PODFILE CHECKSUM: 8f95fdaa6720f96bbfe21d79a4e04547f624ff7d
+
+COCOAPODS: 1.16.2

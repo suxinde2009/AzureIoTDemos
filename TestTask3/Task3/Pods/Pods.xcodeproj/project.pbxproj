@@ -1,0 +1,1819 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		33A34AAD0DA2A9C4BF04322A631A7795 /* AzureuMockC */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 97DBEFF1E18E936E47B5EE1244F6A420 /* Build configuration list for PBXAggregateTarget "AzureuMockC" */;
+			buildPhases = (
+			);
+			dependencies = (
+				74550B3D34E8E6D420B3D0F574560F30 /* PBXTargetDependency */,
+			);
+			name = AzureuMockC;
+		};
+		D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 0DF2EE5F125C1488B3DF97997A7FE0CE /* Build configuration list for PBXAggregateTarget "AzureMacroUtils" */;
+			buildPhases = (
+			);
+			dependencies = (
+			);
+			name = AzureMacroUtils;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		001F78F20B45A722264D237B472279BA /* azure_base32.c in Sources */ = {isa = PBXBuildFile; fileRef = 903CF0B7D48174AC59AF3832CCE88AAA /* azure_base32.c */; };
+		005E5A85276B3FDB9335502C8C3FB5C2 /* utf8_checker.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = D2C38D0FDB254910430EE7EB58FE6443 /* utf8_checker.h */; };
+		00A2AA258274871EDD3C6D1379D33A92 /* sha.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 639B5A5E0CFB19864FD69ACE3DA2808B /* sha.h */; };
+		01A9BFD6D1CCF4471A09D21CF913E69A /* tickcounter.h in Headers */ = {isa = PBXBuildFile; fileRef = 6C81BEFC7A612B9D3EF669BB68062528 /* tickcounter.h */; };
+		020D7C0D9678506D76FCA6409E770D44 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		0455F59BD715734FA3DFBEDA84D7D17F /* dns_resolver.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E0C77A77A2DAE0CA398C1064C4F1BFD /* dns_resolver.h */; };
+		0578835EC1F404E6B799C8DA041EAFA6 /* linux_time.h in Headers */ = {isa = PBXBuildFile; fileRef = 510CBD39D0ABF5E4BCD1166E2BE37DB3 /* linux_time.h */; };
+		0602689000F591330701D8B9985DB84B /* tlsio_appleios.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 21B3505443DDDAB4667506942932C015 /* tlsio_appleios.h */; };
+		061AB2001237A8FFB9F7B6F159F9C687 /* optionhandler.c in Sources */ = {isa = PBXBuildFile; fileRef = 4C5901719FBE931D7B180ADDD94623DD /* optionhandler.c */; };
+		06845BFA0D9A3741CE6C47888C216734 /* gb_stdio.c in Sources */ = {isa = PBXBuildFile; fileRef = B1F85E3F834DFE2BD20AD5DDF01CB425 /* gb_stdio.c */; };
+		06BEF1E6D95092D1F1278FF9CFE2BF89 /* Pods-Task3-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E2FA0E6E7392DF144D8C3121FCBF35B6 /* Pods-Task3-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		09C731C410A46329D2E74BD83034A72D /* http_proxy_io.c in Sources */ = {isa = PBXBuildFile; fileRef = FF243048820F88F7FFFC28D97F2E9E6E /* http_proxy_io.c */; };
+		0A024585D3B9CB9F92F5C8BF376E7758 /* hmac.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = FB0E957C11FA5030B40051912526F4C0 /* hmac.h */; };
+		0BCB88D8C0912771C62683814013FAAB /* httpapiex.c in Sources */ = {isa = PBXBuildFile; fileRef = EDC8FD1459A8D2047E892B2E298543A8 /* httpapiex.c */; };
+		0BFFDF6DB46394AD036B19FDA3962ABF /* constbuffer_array.h in Headers */ = {isa = PBXBuildFile; fileRef = D8871714B8B158783C052C8DA778E2CC /* constbuffer_array.h */; };
+		0D45CB7053FD6DC1C6B1F7C3CF240361 /* xlogging.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 42B8C967FB3AF457CD108135F5F2AF29 /* xlogging.h */; };
+		0F571E1EA463076823E7469DCD2CCBEF /* refcount_os.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 8B047BC39EF3D13684C187DE4A7A05DF /* refcount_os.h */; };
+		0FDBFD231FF350022A28E4747D0A9770 /* crt_abstractions.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = AF55E7B377D1606D7D490350FEC95805 /* crt_abstractions.h */; };
+		10DCE72C791B70B00DA13FD48767A603 /* connection_string_parser.c in Sources */ = {isa = PBXBuildFile; fileRef = 8F6F338641134E4914F99E3259465C8C /* connection_string_parser.c */; };
+		11CF272647FC363C1E4298A5880E1F2E /* httpapi.h in Headers */ = {isa = PBXBuildFile; fileRef = 66FF0DE5A4943ED3C5F3F9B87BF21A69 /* httpapi.h */; };
+		11EA7729149707FB7E126CE24C79A8A9 /* vector.c in Sources */ = {isa = PBXBuildFile; fileRef = 8C762174EA467990BBD68AC7819AD57F /* vector.c */; };
+		166C5F432EB44B8F6B536007FC748D56 /* string_tokenizer_types.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = DDA0877CFC53A44FD516530C1E831614 /* string_tokenizer_types.h */; };
+		17B52330E52405127BA18B0B431B3C51 /* tlsio_options.c in Sources */ = {isa = PBXBuildFile; fileRef = AC988967F6188E3D54E18C704F9E5D64 /* tlsio_options.c */; };
+		1B036CA7332BCE042899B4CB38B49AC0 /* shared_util_options.h in Headers */ = {isa = PBXBuildFile; fileRef = B2F807CD318413FBD3A0BD32EBE4BCDC /* shared_util_options.h */; };
+		1E73DB1C962B770E6F6B3BC53DC90610 /* gballoc.h in Headers */ = {isa = PBXBuildFile; fileRef = 289BA49F71EE248F1299D23F3E22CBC8 /* gballoc.h */; };
+		20630A59AC3892E46828A80B3F2FD273 /* tlsio_options.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = AC815D82070F2B8DEBA75FC79BFFD7CE /* tlsio_options.h */; };
+		20BA651591D0DD5188FB016CF0669D7F /* connection_string_parser.h in Headers */ = {isa = PBXBuildFile; fileRef = B7EE1501B3FB754B36CC894F60DC23B3 /* connection_string_parser.h */; };
+		20BD3C72513988286E04EACC807D4901 /* hmacsha256.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 39104BDE364E6CD85358FDCC086F9267 /* hmacsha256.h */; };
+		213C297AC26D1FE8D58693D9EAEB2F3D /* vector.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 27293438322D9C4F881200A1F0455297 /* vector.h */; };
+		2144BA7E34CEA004DA8D2CDB70752605 /* uuid.c in Sources */ = {isa = PBXBuildFile; fileRef = D8623C02289A72BAD79AFE32223A42D3 /* uuid.c */; };
+		21A3980BA01CF1E1B6F989180C9EE8D7 /* constbuffer_array.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = D8871714B8B158783C052C8DA778E2CC /* constbuffer_array.h */; };
+		22070C6D875D7E4801D86B7E7022FC48 /* tcpsocketconnection_c.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 1E55FDEE46E029FE0824D07A59B3B311 /* tcpsocketconnection_c.h */; };
+		249E4480A4BEF5810E2AE9821647A591 /* uws_frame_encoder.h in Headers */ = {isa = PBXBuildFile; fileRef = D68563136D03DE2F3F9D386BACD8EFEF /* uws_frame_encoder.h */; };
+		25FE8664AD790C2705EE3F689340A089 /* urlencode.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D3270799B5B9696D470F9126C72DF8A /* urlencode.h */; };
+		2632EFC7DF01F9D0380726BDC8A14F46 /* string_tokenizer_types.h in Headers */ = {isa = PBXBuildFile; fileRef = DDA0877CFC53A44FD516530C1E831614 /* string_tokenizer_types.h */; };
+		265766AAA1C572F19E00FD4103CD94F5 /* azure_base32.h in Headers */ = {isa = PBXBuildFile; fileRef = 29A2A13368ACDD8AE3F479C271C3D768 /* azure_base32.h */; };
+		27B06C5712F531A14BC96245A9974821 /* uniqueid.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 4CBCDD099F97ECD0F6C6151CFDB1A995 /* uniqueid.h */; };
+		2984A82E691926282201E23A476703F4 /* sha384-512.c in Sources */ = {isa = PBXBuildFile; fileRef = 5FE7224C8EAF73E4BF6C8E1FCDE0D9C8 /* sha384-512.c */; };
+		2CEDE0686F88C336F9DE3AA8AD475863 /* gb_rand.h in Headers */ = {isa = PBXBuildFile; fileRef = 284271A512078E7C992F0D77279107D3 /* gb_rand.h */; };
+		2D27B9156BC7935946AF2E9E3D882A61 /* tlsio_cyclonessl.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = BA5F5E0EF8C68648EB7898897FC475C8 /* tlsio_cyclonessl.h */; };
+		2DF5A901EF6C991D652D60585B02C0BD /* condition.h in Headers */ = {isa = PBXBuildFile; fileRef = A74D8CFC9F4EB6647B9F71BF5D15EF63 /* condition.h */; };
+		2EA87953B22E0E6FA187812EF507549A /* tickcounter.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 6C81BEFC7A612B9D3EF669BB68062528 /* tickcounter.h */; };
+		2FB2136BAF52B31F319A1E1B038A2771 /* tlsio_appleios.c in Sources */ = {isa = PBXBuildFile; fileRef = 991138ABCFA2E1D22113E7FE0ECFCFD6 /* tlsio_appleios.c */; };
+		2FC9DC73B7B4667F2F1AA55FFC8F3055 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		302463A3D9ED83EECBC8F6E6E560A8E0 /* strings.c in Sources */ = {isa = PBXBuildFile; fileRef = 05D0402E4C14029CCE59F4202F0A4D85 /* strings.c */; };
+		31D121890591C65E4394A2559934920A /* httpheaders.h in Headers */ = {isa = PBXBuildFile; fileRef = 4BE03586DDEE3545C8BF286E5AEC46FC /* httpheaders.h */; };
+		328786A4AFCFF24A0092A879FE8F06C1 /* http_proxy_io.h in Headers */ = {isa = PBXBuildFile; fileRef = 0577C72DC767D70F41C1394E708104F4 /* http_proxy_io.h */; };
+		331A5012A4165E1BCAA60261D3028BDC /* string_token.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 6AEB6A834C7264DFD57ADE18A52ACF75 /* string_token.h */; };
+		3497BBE9400E4A1E20EB9E7E90C98E6D /* sastoken.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 611037CDBFAC697744ED9D85B0DF845F /* sastoken.h */; };
+		34BAE8493EDE8049BC29117628299324 /* hmacsha256.c in Sources */ = {isa = PBXBuildFile; fileRef = ACE0573F93BC449529DAAB452FFCA032 /* hmacsha256.c */; };
+		34C9EFB575CCD3E7C795F748C487148A /* mqttconst.h in Copy azure_umqtt_c Public Headers */ = {isa = PBXBuildFile; fileRef = 44BFEC67B2550E2339993813DBED88DC /* mqttconst.h */; };
+		34F445A629F70DC10EBFBAB3BCE98E6F /* linux_time.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 510CBD39D0ABF5E4BCD1166E2BE37DB3 /* linux_time.h */; };
+		364A4D72050AE1EB416D40E9ABD8A981 /* refcount_os.h in Headers */ = {isa = PBXBuildFile; fileRef = 8B047BC39EF3D13684C187DE4A7A05DF /* refcount_os.h */; };
+		36B201C6FD490BB6B5BEB34099C2324C /* sha-private.h in Headers */ = {isa = PBXBuildFile; fileRef = 96085E416DA16137C30AA9A1075DE9BC /* sha-private.h */; };
+		37CE6FCFB89ECAD9EBB24BDDF1E76ABD /* hmac.c in Sources */ = {isa = PBXBuildFile; fileRef = 19376551114E8E84BEC1C119383D3EA1 /* hmac.c */; };
+		382ABF75F0E31A74E794B2E1B8680E23 /* const_defines.h in Headers */ = {isa = PBXBuildFile; fileRef = ABCEA95E17A783A5AE273A0DE244A648 /* const_defines.h */; };
+		395EB09AF0E8910884EDAF1B7F29986E /* mqtt_codec.c in Sources */ = {isa = PBXBuildFile; fileRef = 093EB1B4D17846B89C6C21F73972B4DE /* mqtt_codec.c */; };
+		3A7374E265DFC7E48969591F8BC78C88 /* map.c in Sources */ = {isa = PBXBuildFile; fileRef = 6FA025A87578EE1124B219EC49D9DB58 /* map.c */; };
+		3AD7CEDB091F7C199DC33152536037FB /* uws_frame_encoder.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = D68563136D03DE2F3F9D386BACD8EFEF /* uws_frame_encoder.h */; };
+		3B213A78FC431FA6D2C1A9D7C233DD84 /* Pods-Task3-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E064778FFD726A4DA36C49DF5517CD8B /* Pods-Task3-dummy.m */; };
+		3D1AE3D80862B3B9578AFBD618EF02D7 /* constbuffer_array_batcher.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 12FFC615FABD1FBF3C9B969DF229D344 /* constbuffer_array_batcher.h */; };
+		3D8254018909E999B55C8A9BFEDCBA4E /* threadapi.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 2B4CDA2D1C1113EB5672B32BB9DAD2CE /* threadapi.h */; };
+		40063A715523D0D7604AF1F72FC5D372 /* crt_abstractions.h in Headers */ = {isa = PBXBuildFile; fileRef = AF55E7B377D1606D7D490350FEC95805 /* crt_abstractions.h */; };
+		408B1C20D15B861FDC9A84D18FCAD285 /* agenttime.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 986C24C6DC7854FDD7ECC4BDC0DEB451 /* agenttime.h */; };
+		42C196EFD4F3917EECFE80AFD16E0287 /* doublylinkedlist.h in Headers */ = {isa = PBXBuildFile; fileRef = 0E3027B0B4320D15D986D31F8C612D89 /* doublylinkedlist.h */; };
+		42DB49A977004E23C7EB6468B5C32B56 /* string_token.c in Sources */ = {isa = PBXBuildFile; fileRef = D7595DEBB7AFB5836C3B16B8440AAA8F /* string_token.c */; };
+		45C5BD82ED8A5820F0D40547B78C7AFC /* uuid.h in Headers */ = {isa = PBXBuildFile; fileRef = 7D0785ADE986377F000523D50EE20BE4 /* uuid.h */; };
+		467E7762CDDAD601F9AB48E7C4E034ED /* AzureIoTUtility-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D0A7B45EE22A8B2AEAC95C786F2F3BE4 /* AzureIoTUtility-dummy.m */; };
+		46D3EBC7B398559255742293E9ECE124 /* constmap.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 1F9939B611FA0866A1092967E65B217A /* constmap.h */; };
+		482E096CDAC4FB7135EE794F1346166C /* tlsio.h in Headers */ = {isa = PBXBuildFile; fileRef = A485F2722495EB4ECFB71B7EA9546FA0 /* tlsio.h */; };
+		4AB69B11570219A80E2D5021DADC75BC /* urlencode.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 4D3270799B5B9696D470F9126C72DF8A /* urlencode.h */; };
+		4B1E32759A11CF46AD729D110FE25BF4 /* refcount.h in Headers */ = {isa = PBXBuildFile; fileRef = DF56AA7CA001A7E844F66DC264B00160 /* refcount.h */; };
+		4B346954013093E92C997651ADA5A918 /* mqtt_message.h in Headers */ = {isa = PBXBuildFile; fileRef = EB64155DA8E93E0CA0C1B573CDD73AFB /* mqtt_message.h */; };
+		4B3C488A13F4EA6F07F6148A5784F3B3 /* optionhandler.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = DEDFC7D96B7BC6868011269A778608F3 /* optionhandler.h */; };
+		4B67C5644D85B6A7620D989697264356 /* httpapiex.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 9F580A565AA1E41678CEC37405819F63 /* httpapiex.h */; };
+		5030C944A8C36D452733D7569382BC48 /* lock.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 30C41829470872722948229DB007B9A8 /* lock.h */; };
+		506DADDB231195922727D2FAB7CEC688 /* urlencode.c in Sources */ = {isa = PBXBuildFile; fileRef = C170B3E2DA052B536107572EE98A04C8 /* urlencode.c */; };
+		5113CF62F7D1F787B578F6F8293219E3 /* singlylinkedlist.h in Headers */ = {isa = PBXBuildFile; fileRef = 89F5D6D6BA4E6BC12ECA6D367B8344B8 /* singlylinkedlist.h */; };
+		518CED142230EFACCB9A203BDDAEB4BC /* srw_lock.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 1A501ADAC27289CB6147E133F6234ADD /* srw_lock.h */; };
+		528C40915E70B8907D04106C1EE8BBD2 /* constbuffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 7974D63506EDB3E24731009D9A46DE5B /* constbuffer.c */; };
+		52A77EA262AC27EC99A77EC7E01AED14 /* gb_rand.c in Sources */ = {isa = PBXBuildFile; fileRef = 3FF717ECB6AFBBCDA2921817DBAFCE3F /* gb_rand.c */; };
+		547F9FB9722CFEC828C1BC4A7D423D96 /* map.h in Headers */ = {isa = PBXBuildFile; fileRef = 5D14192BAB6F2E74D13E5519A5C6A100 /* map.h */; };
+		5901D89CC281AFEAD8DFF425A96E6735 /* uniqueid.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CBCDD099F97ECD0F6C6151CFDB1A995 /* uniqueid.h */; };
+		5AABBDFA4B1BF71815D38FA619399C60 /* optimize_size.h in Headers */ = {isa = PBXBuildFile; fileRef = 4E757BC0513FDE0CA3133DCD2211CC61 /* optimize_size.h */; };
+		5D12872162B1BC9765A5FC6F466EAE7D /* mqtt_codec.h in Copy azure_umqtt_c Public Headers */ = {isa = PBXBuildFile; fileRef = B896ACC1D3EB7C5A6FC473715BABBA4C /* mqtt_codec.h */; };
+		5E33F23B47C8171BFABA708E6C8D55A5 /* wsio.h in Headers */ = {isa = PBXBuildFile; fileRef = D1F67C6E95DBA011B0377F5364A41724 /* wsio.h */; };
+		5E5898833BE63C35906F6BEDBA0FAB22 /* hmacsha256.h in Headers */ = {isa = PBXBuildFile; fileRef = 39104BDE364E6CD85358FDCC086F9267 /* hmacsha256.h */; };
+		5F4D13C4BCD097A9AA8306B857E90E7A /* constmap.c in Sources */ = {isa = PBXBuildFile; fileRef = 34D4EBB8F11A3D13BE367856DA2EBBDB /* constmap.c */; };
+		5FC986E6FD418B238F35A29365982772 /* usha.c in Sources */ = {isa = PBXBuildFile; fileRef = 9E93A36380958172485601A70D25E158 /* usha.c */; };
+		6235E482FCC67E4F7F7BB59D75C78E47 /* buffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 51599236B61570A8C33A1ABACFA0A1E0 /* buffer.c */; };
+		629A0D055B719C6FDA646E012440FB5F /* string_tokenizer.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 6183B03E3B1401BE3AD9CD73DA0F48F3 /* string_tokenizer.h */; };
+		6432211142ADBA6E9ED35EFB9050C01B /* mqtt_client.c in Sources */ = {isa = PBXBuildFile; fileRef = 573B6B1D5AE2A49F81942DEE86776738 /* mqtt_client.c */; };
+		659A2D3ED3B228965A0BACB7F17B498F /* refcount.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = DF56AA7CA001A7E844F66DC264B00160 /* refcount.h */; };
+		6646A3B6C8290BDD58DEE29AECF10EB8 /* xlogging.h in Headers */ = {isa = PBXBuildFile; fileRef = 42B8C967FB3AF457CD108135F5F2AF29 /* xlogging.h */; };
+		698767ADA427A6D51440A1275689FC5E /* strings.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 9802B328B2699C822A80E03CAFAB9310 /* strings.h */; };
+		6AC88EBABEE8EF415BED7CF56E190148 /* azure_base32.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 29A2A13368ACDD8AE3F479C271C3D768 /* azure_base32.h */; };
+		6CDC1E2A936BA73262BBBC0EC11BAE52 /* sha224.c in Sources */ = {isa = PBXBuildFile; fileRef = 24EBCA4C27B460242FB75DA810B45457 /* sha224.c */; };
+		6D6185C5DE5FF123000FC84B71F11AD4 /* ws_url.h in Headers */ = {isa = PBXBuildFile; fileRef = 2175A446E0529394EF73C5D50768362C /* ws_url.h */; };
+		6E21EF8B0A87FCE299636B9AD04A047A /* memory_data.c in Sources */ = {isa = PBXBuildFile; fileRef = 31DE7739DFA783FD71257267342E92D1 /* memory_data.c */; };
+		6EAEE20B1D9B3159992EB754488926FF /* sastoken.c in Sources */ = {isa = PBXBuildFile; fileRef = 9C756883FE5751FD4A150EE51873C0EE /* sastoken.c */; };
+		71A87B4B5CA076920716D4313592E167 /* tlsio_appleios.h in Headers */ = {isa = PBXBuildFile; fileRef = 21B3505443DDDAB4667506942932C015 /* tlsio_appleios.h */; };
+		71BADA9523373D0FD9294116C681559B /* envvariable.h in Headers */ = {isa = PBXBuildFile; fileRef = C2F4FD5EF2F8F76AF14B1CC8AE343B41 /* envvariable.h */; };
+		73295DCA9808B8B48626E8E2DEC5E128 /* constbuffer_array_batcher.c in Sources */ = {isa = PBXBuildFile; fileRef = D9FF6DD00CF6B296BDA375E8E5D137E0 /* constbuffer_array_batcher.c */; };
+		76118A806D5A6ACEA99F92AFD901FC09 /* constbuffer_array.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1A81760A3848BA868D146D64125035 /* constbuffer_array.c */; };
+		766E9D4ED459201B26D56343898DBAC8 /* mqtt_codec.h in Headers */ = {isa = PBXBuildFile; fileRef = B896ACC1D3EB7C5A6FC473715BABBA4C /* mqtt_codec.h */; };
+		799594BC0B16FBE824A479ED58AD45BD /* vector_types_internal.h in Headers */ = {isa = PBXBuildFile; fileRef = DFA76BE0E44BF759873373D9083E13D7 /* vector_types_internal.h */; };
+		799AE098FB1BA59E68BAF058D0F4E4FC /* mqtt_client.h in Headers */ = {isa = PBXBuildFile; fileRef = 8233D85171664C2E97E190EBB41D35B3 /* mqtt_client.h */; };
+		7D0BF65DC6454D3AB0236EB719F85D5A /* const_defines.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = ABCEA95E17A783A5AE273A0DE244A648 /* const_defines.h */; };
+		7E1F5BC07A78B461F9E822C07F679F66 /* gb_stdio.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 23126E0D8F5872562E8B144C157BBBDB /* gb_stdio.h */; };
+		7E5D50B678372B63A42D7232075324A1 /* gb_stdio.h in Headers */ = {isa = PBXBuildFile; fileRef = 23126E0D8F5872562E8B144C157BBBDB /* gb_stdio.h */; };
+		7E905EBE5D41A48994712C0FD1E13D32 /* httpheaders.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 4BE03586DDEE3545C8BF286E5AEC46FC /* httpheaders.h */; };
+		80FC7ADFC01173C31E3CE563C58FC120 /* vector_types.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 7F4D019DD685DFBB29D482547919FEDE /* vector_types.h */; };
+		846B6E10CF7BB325FB2EE86A69A447EC /* threadapi_pthreads.c in Sources */ = {isa = PBXBuildFile; fileRef = 6891AC51184208B8AEB115ABFE6C88BD /* threadapi_pthreads.c */; };
+		8550DE6B38BB05E3B37D5520C86E02D7 /* doublylinkedlist.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 0E3027B0B4320D15D986D31F8C612D89 /* doublylinkedlist.h */; };
+		87126F01D4DA57062B4F56D0B1CE3090 /* optimize_size.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 4E757BC0513FDE0CA3133DCD2211CC61 /* optimize_size.h */; };
+		872EAB51912C4E6032F00B305E221956 /* crt_abstractions.c in Sources */ = {isa = PBXBuildFile; fileRef = EF9F2CE95A7CFBBB9D230900C651BAC8 /* crt_abstractions.c */; };
+		87CFA8C0A47577BA640448E548C64489 /* socket_async_os.h in Headers */ = {isa = PBXBuildFile; fileRef = 9E38FE9D415FE95334E84ED58FE31F6F /* socket_async_os.h */; };
+		88A93273717A8D0D7A17CE1CB0F34DD7 /* azure_base64.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = BEBF41D20806931A29A93FFCB9BB4507 /* azure_base64.h */; };
+		8994A0EE4F2E432F11EF8AB6E26ABA09 /* string_tokenizer.h in Headers */ = {isa = PBXBuildFile; fileRef = 6183B03E3B1401BE3AD9CD73DA0F48F3 /* string_tokenizer.h */; };
+		8A56A15F87C0B2ABC35F169D9DC3FCD8 /* consolelogger.c in Sources */ = {isa = PBXBuildFile; fileRef = C9F20B32372B8A7D186432DCD8979846 /* consolelogger.c */; };
+		8B6BA8D4A8E1E08388844B5DD84319FB /* lock.h in Headers */ = {isa = PBXBuildFile; fileRef = 30C41829470872722948229DB007B9A8 /* lock.h */; };
+		8C78EAC73A63EDF2CBFD944BCEBB54EB /* http_proxy_io.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 0577C72DC767D70F41C1394E708104F4 /* http_proxy_io.h */; };
+		8EB9B897581A59F29F77CA1462AC27EF /* condition.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = A74D8CFC9F4EB6647B9F71BF5D15EF63 /* condition.h */; };
+		9036251D176A56E164567521F772973C /* singlylinkedlist.c in Sources */ = {isa = PBXBuildFile; fileRef = BED0F5B2984A073E993CF89310A559B4 /* singlylinkedlist.c */; };
+		90F1766023A1C046F34917DDF6DCBD0B /* buffer_.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 5748497E08F9141ECE849AA82D7B0378 /* buffer_.h */; };
+		9379FD030CD97973870BE7C524735913 /* httpapi_compact.c in Sources */ = {isa = PBXBuildFile; fileRef = F173869D13BE77F501165A06B88F650D /* httpapi_compact.c */; };
+		951B376FCEC5763EFE96A8DA3AB758C8 /* tcpsocketconnection_c.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E55FDEE46E029FE0824D07A59B3B311 /* tcpsocketconnection_c.h */; };
+		97D34F201F9B56662C5F8813837B7984 /* ws_url.c in Sources */ = {isa = PBXBuildFile; fileRef = 5E132026618EA1289DCA22719DC0E072 /* ws_url.c */; };
+		97E823070B31A658B325FFEF8A7C257F /* tlsio.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = A485F2722495EB4ECFB71B7EA9546FA0 /* tlsio.h */; };
+		9A4A8453C86B90F93978FF50250198B0 /* httpapiexsas.c in Sources */ = {isa = PBXBuildFile; fileRef = 6E2E96F4DC632F5B75654A50AB883645 /* httpapiexsas.c */; };
+		9A7414EA9F37B79569204883ACC59E24 /* uuid.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 7D0785ADE986377F000523D50EE20BE4 /* uuid.h */; };
+		9B41FD7B96689EA8F089B332F78FA2C0 /* lock_pthreads.c in Sources */ = {isa = PBXBuildFile; fileRef = F5BBD55055299B980E55CE3F3BF54758 /* lock_pthreads.c */; };
+		9C044B050C859B6A89F8B906EDC303CF /* consolelogger.h in Headers */ = {isa = PBXBuildFile; fileRef = DF2FA15152288F47D938005EF003A514 /* consolelogger.h */; };
+		9DA3BA9F275178ACDF72AB7C2E24B207 /* hmac.h in Headers */ = {isa = PBXBuildFile; fileRef = FB0E957C11FA5030B40051912526F4C0 /* hmac.h */; };
+		9DBBED7C303AC48762292E35217464A8 /* httpapiexsas.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 7351726AC24A8A5EF9A9E41CDACC7385 /* httpapiexsas.h */; };
+		9EEF0C5E63554FB8325A9E91ABBF5365 /* gbnetwork.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = BCC2778F8808BB3219133D3B136F22DE /* gbnetwork.h */; };
+		A0C2DBF910DD1E0698D69A438D4814AC /* sastoken.h in Headers */ = {isa = PBXBuildFile; fileRef = 611037CDBFAC697744ED9D85B0DF845F /* sastoken.h */; };
+		A1D7C99E18825AB600FE9658A45400D8 /* platform.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 99D04DB6AC391BA9C3781F67C5C1428C /* platform.h */; };
+		A341FC74A82EE5990922626626141A7F /* gb_time.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 90CA7CF28B71F0F2567160579BBA9717 /* gb_time.h */; };
+		A3A04A0F829F9C215A46331ADE7A5BC2 /* dns_resolver.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 7E0C77A77A2DAE0CA398C1064C4F1BFD /* dns_resolver.h */; };
+		A50F3ADC305FCF62C90B812A0E4AE68F /* srw_lock.h in Headers */ = {isa = PBXBuildFile; fileRef = 1A501ADAC27289CB6147E133F6234ADD /* srw_lock.h */; };
+		A52DDE5493697B722851901CEC6C2F8A /* xio.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = C0408381F23C48A91672B1EEBFD41A97 /* xio.h */; };
+		A59B68B27F7F7E08E91DF1B9E127AC13 /* gballoc.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 289BA49F71EE248F1299D23F3E22CBC8 /* gballoc.h */; };
+		A607793E94878F2110B0A20D0D1F35B5 /* map.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 5D14192BAB6F2E74D13E5519A5C6A100 /* map.h */; };
+		A6CB864824A0258957D80390D4E6366B /* vector_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F4D019DD685DFBB29D482547919FEDE /* vector_types.h */; };
+		A98FF6C02F6FCB3C0027A6BEA5CB2AA1 /* constmap.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F9939B611FA0866A1092967E65B217A /* constmap.h */; };
+		AA11020A61CD83535AD157485207D775 /* mqtt_client.h in Copy azure_umqtt_c Public Headers */ = {isa = PBXBuildFile; fileRef = 8233D85171664C2E97E190EBB41D35B3 /* mqtt_client.h */; };
+		AB0BC3415B7A7E61DC4A23FCE6C1C653 /* dns_resolver_sync.c in Sources */ = {isa = PBXBuildFile; fileRef = 18EA7849CAC297AB1FBC4EED17DD9A6A /* dns_resolver_sync.c */; };
+		AB89F120216CC41AB0D4528C0A1D560D /* constbuffer.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 6E206DCE0966C8EC239BC2BBC42AA291 /* constbuffer.h */; };
+		AE754E309CDCD55BA61E2C80662BA71E /* socketio.h in Headers */ = {isa = PBXBuildFile; fileRef = BDB01D09A83E31F5C12699E7D7A11E72 /* socketio.h */; };
+		B03069CDFE90E46426B4CFDF581283CB /* envvariable.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = C2F4FD5EF2F8F76AF14B1CC8AE343B41 /* envvariable.h */; };
+		B121321E32E567ADC80F803D5C692F03 /* agenttime.c in Sources */ = {isa = PBXBuildFile; fileRef = BE26005F84B47D992FE0D7F10A6AA894 /* agenttime.c */; };
+		B1B1BFA89250F25162696C5354037173 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		B1C2232E1E4DB7A2844B987F155C965F /* vector_types_internal.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = DFA76BE0E44BF759873373D9083E13D7 /* vector_types_internal.h */; };
+		B3A9611011B4EC730FA3AA41205CCFC4 /* constbuffer_array_batcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 12FFC615FABD1FBF3C9B969DF229D344 /* constbuffer_array_batcher.h */; };
+		B480DA7A4A635B68490B87229DB2C7BD /* mqttconst.h in Headers */ = {isa = PBXBuildFile; fileRef = 44BFEC67B2550E2339993813DBED88DC /* mqttconst.h */; };
+		B5D995158BE50C999D4ECC56AD2CDD36 /* safe_math.h in Headers */ = {isa = PBXBuildFile; fileRef = A5C09E0F641F5AC3CA7B93EDC2DF161B /* safe_math.h */; };
+		B859048580CDEE6689E63A2AC13D8EE8 /* wsio.c in Sources */ = {isa = PBXBuildFile; fileRef = 57942587BF06B900953D172DE2FDC3BC /* wsio.c */; };
+		B899E8FC2D3FDC3F1F1CEA5E9497B7D7 /* utf8_checker.c in Sources */ = {isa = PBXBuildFile; fileRef = 818A0A165FBB2FF00D649A1590E062E6 /* utf8_checker.c */; };
+		B8FE600EA5D63A9E8E08450DFC58C50D /* httpheaders.c in Sources */ = {isa = PBXBuildFile; fileRef = 8971AD27D8FC022AD41857837AB439DF /* httpheaders.c */; };
+		BBB95D78D1AFB79021E23E4BC5B1B59B /* constbuffer.h in Headers */ = {isa = PBXBuildFile; fileRef = 6E206DCE0966C8EC239BC2BBC42AA291 /* constbuffer.h */; };
+		BCBCE4D89ECB883DA777D70399746A9E /* uws_client.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 2812C2D336705337528F89A5EE17C9F0 /* uws_client.h */; };
+		BD8CBF7D863E5DCE669114CE5E93DB55 /* gbnetwork.h in Headers */ = {isa = PBXBuildFile; fileRef = BCC2778F8808BB3219133D3B136F22DE /* gbnetwork.h */; };
+		BDECE84156D3FEF1405194B415DCA881 /* ws_url.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 2175A446E0529394EF73C5D50768362C /* ws_url.h */; };
+		BF0A7F90717732C36A4A1E3F146443B6 /* gb_rand.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 284271A512078E7C992F0D77279107D3 /* gb_rand.h */; };
+		BF10C252124644AC83203645A5E01008 /* vector.h in Headers */ = {isa = PBXBuildFile; fileRef = 27293438322D9C4F881200A1F0455297 /* vector.h */; };
+		BF2C377F2F85D511A74B25A38E5E6C23 /* wsio.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = D1F67C6E95DBA011B0377F5364A41724 /* wsio.h */; };
+		C146D516AFF594750E56FF4700AC4E8F /* mqtt_message.h in Copy azure_umqtt_c Public Headers */ = {isa = PBXBuildFile; fileRef = EB64155DA8E93E0CA0C1B573CDD73AFB /* mqtt_message.h */; };
+		C1C579ABBACC2BFC233F0207C4C4257E /* strings.h in Headers */ = {isa = PBXBuildFile; fileRef = 9802B328B2699C822A80E03CAFAB9310 /* strings.h */; };
+		C53BEDF424DA4D8182E1AF6E928AA126 /* httpapiexsas.h in Headers */ = {isa = PBXBuildFile; fileRef = 7351726AC24A8A5EF9A9E41CDACC7385 /* httpapiexsas.h */; };
+		C5FA50FD311968E7E52E9913B9BA81DC /* optionhandler.h in Headers */ = {isa = PBXBuildFile; fileRef = DEDFC7D96B7BC6868011269A778608F3 /* optionhandler.h */; };
+		C6C6B29B863C232817644BBC0DC50AC1 /* platform.h in Headers */ = {isa = PBXBuildFile; fileRef = 99D04DB6AC391BA9C3781F67C5C1428C /* platform.h */; };
+		C8C4C4DFE6B739B609D9965D014783FC /* utf8_checker.h in Headers */ = {isa = PBXBuildFile; fileRef = D2C38D0FDB254910430EE7EB58FE6443 /* utf8_checker.h */; };
+		C9725F4CB2107C616C5BF53F015E023D /* xio.c in Sources */ = {isa = PBXBuildFile; fileRef = 4C5FF259B41C1DE94FF9DA62DD9D6E77 /* xio.c */; };
+		C9728F0C9DE435C9E7DCD96E2FCB69AC /* shared_util_options.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = B2F807CD318413FBD3A0BD32EBE4BCDC /* shared_util_options.h */; };
+		CC1137FFABEF144C8ED373521CF8536B /* gb_time.c in Sources */ = {isa = PBXBuildFile; fileRef = 5599EE70CF677C67D5B09DE35E864102 /* gb_time.c */; };
+		CC6943541EC5F3AEFEB96F36567BB993 /* consolelogger.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = DF2FA15152288F47D938005EF003A514 /* consolelogger.h */; };
+		CF80A7A93E9416E3FF9557AB69088FFA /* sha1.c in Sources */ = {isa = PBXBuildFile; fileRef = AE77B717C0CD4E857977ECEBA83131E9 /* sha1.c */; };
+		D03AEB3A7863A06EE58B2A24479C5A8E /* socket_async_os.h in Copy . Public Headers */ = {isa = PBXBuildFile; fileRef = 9E38FE9D415FE95334E84ED58FE31F6F /* socket_async_os.h */; };
+		D0C68343DB47423569D6F15F4880E1DE /* singlylinkedlist.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 89F5D6D6BA4E6BC12ECA6D367B8344B8 /* singlylinkedlist.h */; };
+		D375A603789C2A74D1B088C2FF078D0F /* mqtt_message.c in Sources */ = {isa = PBXBuildFile; fileRef = 53B6A9C00DE14AC19A14F6A68C489044 /* mqtt_message.c */; };
+		D4BF04106D20F004CB2CCFDB78FD222B /* sha-private.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 96085E416DA16137C30AA9A1075DE9BC /* sha-private.h */; };
+		D6A25AE4FF27C824A945C015BF7C9ACA /* buffer_.h in Headers */ = {isa = PBXBuildFile; fileRef = 5748497E08F9141ECE849AA82D7B0378 /* buffer_.h */; };
+		DAE2932BB04DB9F71B86B2855C405D24 /* azure_base64.c in Sources */ = {isa = PBXBuildFile; fileRef = A991C59A3969CE2C4A4AD0D666180D79 /* azure_base64.c */; };
+		DB36C0C1BCCD4FF35D93B0B57512D2FB /* connection_string_parser.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = B7EE1501B3FB754B36CC894F60DC23B3 /* connection_string_parser.h */; };
+		DC0A7199F41680888D6F3B813C4FF610 /* tickcounter_linux.c in Sources */ = {isa = PBXBuildFile; fileRef = 3E61606313378248259108B47EBDAD5E /* tickcounter_linux.c */; };
+		DCD7C3051362B780404E612C3358A58E /* linux_time.c in Sources */ = {isa = PBXBuildFile; fileRef = A462EFF366400FDA40E848D2CD81BAFD /* linux_time.c */; };
+		DD0E1BD3E16674172577AC26BCEF4D7B /* uws_client.c in Sources */ = {isa = PBXBuildFile; fileRef = 0CC0DEC7795FB53C24595969327D1FF3 /* uws_client.c */; };
+		DD891CE0F81556383071C3387D1801C2 /* platform_appleios.c in Sources */ = {isa = PBXBuildFile; fileRef = F4DEFBB6CC042B6A22E4C376804EFB0E /* platform_appleios.c */; };
+		E09069CBD99641C25E37C1A4BC51B6BB /* sha.h in Headers */ = {isa = PBXBuildFile; fileRef = 639B5A5E0CFB19864FD69ACE3DA2808B /* sha.h */; };
+		E2DC66142AEB2D630C056D2957EE14B2 /* string_tokenizer.c in Sources */ = {isa = PBXBuildFile; fileRef = FFF5924F9977C8E2261E34FD34EDEE5D /* string_tokenizer.c */; };
+		E4469E3E9D3D17068A467492313DD7F3 /* tlsio_options.h in Headers */ = {isa = PBXBuildFile; fileRef = AC815D82070F2B8DEBA75FC79BFFD7CE /* tlsio_options.h */; };
+		E45BEF646683B2D69C5EEF8FAB2ACA71 /* AzureIoTuMqtt-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B40AA56448726A56A66D90A4F3A09212 /* AzureIoTuMqtt-dummy.m */; };
+		E52D516D207DAF76D625A3AB4750D213 /* strings_types.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 792FEC2C745361CBE41B1CE582797770 /* strings_types.h */; };
+		E6AF8EDBCE70AFCBA043E042E33EA423 /* uws_frame_encoder.c in Sources */ = {isa = PBXBuildFile; fileRef = 2330F95001DFD37C48BAA0144CD48C8A /* uws_frame_encoder.c */; };
+		E74DCE3051ACC90AB5A818053FECBBEE /* httpapiex.h in Headers */ = {isa = PBXBuildFile; fileRef = 9F580A565AA1E41678CEC37405819F63 /* httpapiex.h */; };
+		EA640759E51CFCEDEAF094532D362B13 /* socketio.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = BDB01D09A83E31F5C12699E7D7A11E72 /* socketio.h */; };
+		EB5673520FCD10A598FA13F36792CFA2 /* agenttime.h in Headers */ = {isa = PBXBuildFile; fileRef = 986C24C6DC7854FDD7ECC4BDC0DEB451 /* agenttime.h */; };
+		ED2DE81BBD55163865935790447390CC /* uniqueid_linux.c in Sources */ = {isa = PBXBuildFile; fileRef = 827CF1FD44E9521748471109D0371808 /* uniqueid_linux.c */; };
+		ED5A97BC0B1C29ED70C9C9B663F3254B /* gb_time.h in Headers */ = {isa = PBXBuildFile; fileRef = 90CA7CF28B71F0F2567160579BBA9717 /* gb_time.h */; };
+		EE63A512A2F54EAC66F6C57D3F3BA861 /* tlsio_cyclonessl.h in Headers */ = {isa = PBXBuildFile; fileRef = BA5F5E0EF8C68648EB7898897FC475C8 /* tlsio_cyclonessl.h */; };
+		EF27AFCE305DE49C7ED6207CAF8D3B41 /* azure_base64.h in Headers */ = {isa = PBXBuildFile; fileRef = BEBF41D20806931A29A93FFCB9BB4507 /* azure_base64.h */; };
+		F1F43DFC37FCF2603EDCF5C0D54741A3 /* threadapi.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B4CDA2D1C1113EB5672B32BB9DAD2CE /* threadapi.h */; };
+		F28ED512D5AECA427C2E59968CF292F2 /* httpapi.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 66FF0DE5A4943ED3C5F3F9B87BF21A69 /* httpapi.h */; };
+		F37898A4020D35B0596D6AEAEA7C271B /* memory_data.h in Headers */ = {isa = PBXBuildFile; fileRef = 6AE5901B711D9B68F6B785A3E133DFD6 /* memory_data.h */; };
+		F39E6FA4E6EF8D4B9B7C6B44138A87D3 /* string_token.h in Headers */ = {isa = PBXBuildFile; fileRef = 6AEB6A834C7264DFD57ADE18A52ACF75 /* string_token.h */; };
+		F3F5CD75D5C6971E0BACD8F385DD6B57 /* uws_client.h in Headers */ = {isa = PBXBuildFile; fileRef = 2812C2D336705337528F89A5EE17C9F0 /* uws_client.h */; };
+		F70CF4C83400678577FFF4B0FD3C9176 /* doublylinkedlist.c in Sources */ = {isa = PBXBuildFile; fileRef = 00663A00F6144C2B74F6119878BB8949 /* doublylinkedlist.c */; };
+		F7593FDC28FCCD755914BB6713C39CC7 /* xio.h in Headers */ = {isa = PBXBuildFile; fileRef = C0408381F23C48A91672B1EEBFD41A97 /* xio.h */; };
+		F85B70FF7806D800EF89EE6E9F745CBD /* strings_types.h in Headers */ = {isa = PBXBuildFile; fileRef = 792FEC2C745361CBE41B1CE582797770 /* strings_types.h */; };
+		F89C537DB37CAE6CD16229042F5FB699 /* xlogging.c in Sources */ = {isa = PBXBuildFile; fileRef = 74BCDCE9B8F41D69C1B879B6E208BE8A /* xlogging.c */; };
+		FFAA8A53A6EC1A8FD52750644CEBF159 /* safe_math.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = A5C09E0F641F5AC3CA7B93EDC2DF161B /* safe_math.h */; };
+		FFD14D707827CD91B518BE44B5BE74A8 /* memory_data.h in Copy azure_c_shared_utility Public Headers */ = {isa = PBXBuildFile; fileRef = 6AE5901B711D9B68F6B785A3E133DFD6 /* memory_data.h */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		139D11455AB6C6A3372A85FEAEA7B342 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0BD06B5E55D97C27F3898036A0B737B0;
+			remoteInfo = AzureIoTuMqtt;
+		};
+		3787AAFC55095194AD80BD1CAA3E7F41 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33A34AAD0DA2A9C4BF04322A631A7795;
+			remoteInfo = AzureuMockC;
+		};
+		70CD2F71E0EC516C8D2BA5EA8C6DDB19 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0F623B6B20ADF25DE20060F87BFF48A3;
+			remoteInfo = AzureIoTUtility;
+		};
+		8071C65A0A83B3B6F7AC8B630D22FC88 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33A34AAD0DA2A9C4BF04322A631A7795;
+			remoteInfo = AzureuMockC;
+		};
+		83016DD701DD8485243799F910BAC067 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1622A3A18403322156C6932098E1E28;
+			remoteInfo = AzureMacroUtils;
+		};
+		8EC506D5259E48403EAC224F6609B1A3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0F623B6B20ADF25DE20060F87BFF48A3;
+			remoteInfo = AzureIoTUtility;
+		};
+		9F910C1F1CFD806E79560D72CB7D3EF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1622A3A18403322156C6932098E1E28;
+			remoteInfo = AzureMacroUtils;
+		};
+		A709B62359424599BE3ACD109DC37FCD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 33A34AAD0DA2A9C4BF04322A631A7795;
+			remoteInfo = AzureuMockC;
+		};
+		AED81B5E0688FBE82CD2043BEF7774B1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1622A3A18403322156C6932098E1E28;
+			remoteInfo = AzureMacroUtils;
+		};
+		B958DABF302AE37F5432CFBCF814338A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1622A3A18403322156C6932098E1E28;
+			remoteInfo = AzureMacroUtils;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2EBF1E929C5A82B8AAD59683CE803010 /* Copy . Public Headers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(PUBLIC_HEADERS_FOLDER_PATH)/.";
+			dstSubfolderSpec = 16;
+			files = (
+				34F445A629F70DC10EBFBAB3BCE98E6F /* linux_time.h in Copy . Public Headers */,
+				D03AEB3A7863A06EE58B2A24479C5A8E /* socket_async_os.h in Copy . Public Headers */,
+				0602689000F591330701D8B9985DB84B /* tlsio_appleios.h in Copy . Public Headers */,
+			);
+			name = "Copy . Public Headers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFE3DA638E6090D064DC0EA2047F0B6A /* Copy azure_umqtt_c Public Headers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(PUBLIC_HEADERS_FOLDER_PATH)/azure_umqtt_c";
+			dstSubfolderSpec = 16;
+			files = (
+				AA11020A61CD83535AD157485207D775 /* mqtt_client.h in Copy azure_umqtt_c Public Headers */,
+				5D12872162B1BC9765A5FC6F466EAE7D /* mqtt_codec.h in Copy azure_umqtt_c Public Headers */,
+				C146D516AFF594750E56FF4700AC4E8F /* mqtt_message.h in Copy azure_umqtt_c Public Headers */,
+				34C9EFB575CCD3E7C795F748C487148A /* mqttconst.h in Copy azure_umqtt_c Public Headers */,
+			);
+			name = "Copy azure_umqtt_c Public Headers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5B7CE951B2C90FFB0F7CCD86EEC419A /* Copy azure_c_shared_utility Public Headers */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(PUBLIC_HEADERS_FOLDER_PATH)/azure_c_shared_utility";
+			dstSubfolderSpec = 16;
+			files = (
+				408B1C20D15B861FDC9A84D18FCAD285 /* agenttime.h in Copy azure_c_shared_utility Public Headers */,
+				6AC88EBABEE8EF415BED7CF56E190148 /* azure_base32.h in Copy azure_c_shared_utility Public Headers */,
+				88A93273717A8D0D7A17CE1CB0F34DD7 /* azure_base64.h in Copy azure_c_shared_utility Public Headers */,
+				90F1766023A1C046F34917DDF6DCBD0B /* buffer_.h in Copy azure_c_shared_utility Public Headers */,
+				8EB9B897581A59F29F77CA1462AC27EF /* condition.h in Copy azure_c_shared_utility Public Headers */,
+				DB36C0C1BCCD4FF35D93B0B57512D2FB /* connection_string_parser.h in Copy azure_c_shared_utility Public Headers */,
+				CC6943541EC5F3AEFEB96F36567BB993 /* consolelogger.h in Copy azure_c_shared_utility Public Headers */,
+				7D0BF65DC6454D3AB0236EB719F85D5A /* const_defines.h in Copy azure_c_shared_utility Public Headers */,
+				AB89F120216CC41AB0D4528C0A1D560D /* constbuffer.h in Copy azure_c_shared_utility Public Headers */,
+				21A3980BA01CF1E1B6F989180C9EE8D7 /* constbuffer_array.h in Copy azure_c_shared_utility Public Headers */,
+				3D1AE3D80862B3B9578AFBD618EF02D7 /* constbuffer_array_batcher.h in Copy azure_c_shared_utility Public Headers */,
+				46D3EBC7B398559255742293E9ECE124 /* constmap.h in Copy azure_c_shared_utility Public Headers */,
+				0FDBFD231FF350022A28E4747D0A9770 /* crt_abstractions.h in Copy azure_c_shared_utility Public Headers */,
+				A3A04A0F829F9C215A46331ADE7A5BC2 /* dns_resolver.h in Copy azure_c_shared_utility Public Headers */,
+				8550DE6B38BB05E3B37D5520C86E02D7 /* doublylinkedlist.h in Copy azure_c_shared_utility Public Headers */,
+				B03069CDFE90E46426B4CFDF581283CB /* envvariable.h in Copy azure_c_shared_utility Public Headers */,
+				BF0A7F90717732C36A4A1E3F146443B6 /* gb_rand.h in Copy azure_c_shared_utility Public Headers */,
+				7E1F5BC07A78B461F9E822C07F679F66 /* gb_stdio.h in Copy azure_c_shared_utility Public Headers */,
+				A341FC74A82EE5990922626626141A7F /* gb_time.h in Copy azure_c_shared_utility Public Headers */,
+				A59B68B27F7F7E08E91DF1B9E127AC13 /* gballoc.h in Copy azure_c_shared_utility Public Headers */,
+				9EEF0C5E63554FB8325A9E91ABBF5365 /* gbnetwork.h in Copy azure_c_shared_utility Public Headers */,
+				0A024585D3B9CB9F92F5C8BF376E7758 /* hmac.h in Copy azure_c_shared_utility Public Headers */,
+				20BD3C72513988286E04EACC807D4901 /* hmacsha256.h in Copy azure_c_shared_utility Public Headers */,
+				8C78EAC73A63EDF2CBFD944BCEBB54EB /* http_proxy_io.h in Copy azure_c_shared_utility Public Headers */,
+				F28ED512D5AECA427C2E59968CF292F2 /* httpapi.h in Copy azure_c_shared_utility Public Headers */,
+				4B67C5644D85B6A7620D989697264356 /* httpapiex.h in Copy azure_c_shared_utility Public Headers */,
+				9DBBED7C303AC48762292E35217464A8 /* httpapiexsas.h in Copy azure_c_shared_utility Public Headers */,
+				7E905EBE5D41A48994712C0FD1E13D32 /* httpheaders.h in Copy azure_c_shared_utility Public Headers */,
+				5030C944A8C36D452733D7569382BC48 /* lock.h in Copy azure_c_shared_utility Public Headers */,
+				A607793E94878F2110B0A20D0D1F35B5 /* map.h in Copy azure_c_shared_utility Public Headers */,
+				FFD14D707827CD91B518BE44B5BE74A8 /* memory_data.h in Copy azure_c_shared_utility Public Headers */,
+				87126F01D4DA57062B4F56D0B1CE3090 /* optimize_size.h in Copy azure_c_shared_utility Public Headers */,
+				4B3C488A13F4EA6F07F6148A5784F3B3 /* optionhandler.h in Copy azure_c_shared_utility Public Headers */,
+				A1D7C99E18825AB600FE9658A45400D8 /* platform.h in Copy azure_c_shared_utility Public Headers */,
+				659A2D3ED3B228965A0BACB7F17B498F /* refcount.h in Copy azure_c_shared_utility Public Headers */,
+				0F571E1EA463076823E7469DCD2CCBEF /* refcount_os.h in Copy azure_c_shared_utility Public Headers */,
+				FFAA8A53A6EC1A8FD52750644CEBF159 /* safe_math.h in Copy azure_c_shared_utility Public Headers */,
+				3497BBE9400E4A1E20EB9E7E90C98E6D /* sastoken.h in Copy azure_c_shared_utility Public Headers */,
+				00A2AA258274871EDD3C6D1379D33A92 /* sha.h in Copy azure_c_shared_utility Public Headers */,
+				D4BF04106D20F004CB2CCFDB78FD222B /* sha-private.h in Copy azure_c_shared_utility Public Headers */,
+				C9728F0C9DE435C9E7DCD96E2FCB69AC /* shared_util_options.h in Copy azure_c_shared_utility Public Headers */,
+				D0C68343DB47423569D6F15F4880E1DE /* singlylinkedlist.h in Copy azure_c_shared_utility Public Headers */,
+				EA640759E51CFCEDEAF094532D362B13 /* socketio.h in Copy azure_c_shared_utility Public Headers */,
+				518CED142230EFACCB9A203BDDAEB4BC /* srw_lock.h in Copy azure_c_shared_utility Public Headers */,
+				331A5012A4165E1BCAA60261D3028BDC /* string_token.h in Copy azure_c_shared_utility Public Headers */,
+				629A0D055B719C6FDA646E012440FB5F /* string_tokenizer.h in Copy azure_c_shared_utility Public Headers */,
+				166C5F432EB44B8F6B536007FC748D56 /* string_tokenizer_types.h in Copy azure_c_shared_utility Public Headers */,
+				698767ADA427A6D51440A1275689FC5E /* strings.h in Copy azure_c_shared_utility Public Headers */,
+				E52D516D207DAF76D625A3AB4750D213 /* strings_types.h in Copy azure_c_shared_utility Public Headers */,
+				22070C6D875D7E4801D86B7E7022FC48 /* tcpsocketconnection_c.h in Copy azure_c_shared_utility Public Headers */,
+				3D8254018909E999B55C8A9BFEDCBA4E /* threadapi.h in Copy azure_c_shared_utility Public Headers */,
+				2EA87953B22E0E6FA187812EF507549A /* tickcounter.h in Copy azure_c_shared_utility Public Headers */,
+				97E823070B31A658B325FFEF8A7C257F /* tlsio.h in Copy azure_c_shared_utility Public Headers */,
+				2D27B9156BC7935946AF2E9E3D882A61 /* tlsio_cyclonessl.h in Copy azure_c_shared_utility Public Headers */,
+				20630A59AC3892E46828A80B3F2FD273 /* tlsio_options.h in Copy azure_c_shared_utility Public Headers */,
+				27B06C5712F531A14BC96245A9974821 /* uniqueid.h in Copy azure_c_shared_utility Public Headers */,
+				4AB69B11570219A80E2D5021DADC75BC /* urlencode.h in Copy azure_c_shared_utility Public Headers */,
+				005E5A85276B3FDB9335502C8C3FB5C2 /* utf8_checker.h in Copy azure_c_shared_utility Public Headers */,
+				9A7414EA9F37B79569204883ACC59E24 /* uuid.h in Copy azure_c_shared_utility Public Headers */,
+				BCBCE4D89ECB883DA777D70399746A9E /* uws_client.h in Copy azure_c_shared_utility Public Headers */,
+				3AD7CEDB091F7C199DC33152536037FB /* uws_frame_encoder.h in Copy azure_c_shared_utility Public Headers */,
+				213C297AC26D1FE8D58693D9EAEB2F3D /* vector.h in Copy azure_c_shared_utility Public Headers */,
+				80FC7ADFC01173C31E3CE563C58FC120 /* vector_types.h in Copy azure_c_shared_utility Public Headers */,
+				B1C2232E1E4DB7A2844B987F155C965F /* vector_types_internal.h in Copy azure_c_shared_utility Public Headers */,
+				BDECE84156D3FEF1405194B415DCA881 /* ws_url.h in Copy azure_c_shared_utility Public Headers */,
+				BF2C377F2F85D511A74B25A38E5E6C23 /* wsio.h in Copy azure_c_shared_utility Public Headers */,
+				A52DDE5493697B722851901CEC6C2F8A /* xio.h in Copy azure_c_shared_utility Public Headers */,
+				0D45CB7053FD6DC1C6B1F7C3CF240361 /* xlogging.h in Copy azure_c_shared_utility Public Headers */,
+			);
+			name = "Copy azure_c_shared_utility Public Headers";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00663A00F6144C2B74F6119878BB8949 /* doublylinkedlist.c */ = {isa = PBXFileReference; includeInIndex = 1; name = doublylinkedlist.c; path = src/doublylinkedlist.c; sourceTree = "<group>"; };
+		0577C72DC767D70F41C1394E708104F4 /* http_proxy_io.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = http_proxy_io.h; path = inc/azure_c_shared_utility/http_proxy_io.h; sourceTree = "<group>"; };
+		05D0402E4C14029CCE59F4202F0A4D85 /* strings.c */ = {isa = PBXFileReference; includeInIndex = 1; name = strings.c; path = src/strings.c; sourceTree = "<group>"; };
+		093EB1B4D17846B89C6C21F73972B4DE /* mqtt_codec.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mqtt_codec.c; path = src/mqtt_codec.c; sourceTree = "<group>"; };
+		0CC0DEC7795FB53C24595969327D1FF3 /* uws_client.c */ = {isa = PBXFileReference; includeInIndex = 1; name = uws_client.c; path = src/uws_client.c; sourceTree = "<group>"; };
+		0E3027B0B4320D15D986D31F8C612D89 /* doublylinkedlist.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = doublylinkedlist.h; path = inc/azure_c_shared_utility/doublylinkedlist.h; sourceTree = "<group>"; };
+		104106EB6A7C7D63DD0E1F89ABB1C9E7 /* AzureMacroUtils.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureMacroUtils.debug.xcconfig; sourceTree = "<group>"; };
+		111251BCF70B3DD3A243B77CE5279EF5 /* AzureIoTuMqtt.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = AzureIoTuMqtt.modulemap; sourceTree = "<group>"; };
+		12FFC615FABD1FBF3C9B969DF229D344 /* constbuffer_array_batcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = constbuffer_array_batcher.h; path = inc/azure_c_shared_utility/constbuffer_array_batcher.h; sourceTree = "<group>"; };
+		18EA7849CAC297AB1FBC4EED17DD9A6A /* dns_resolver_sync.c */ = {isa = PBXFileReference; includeInIndex = 1; name = dns_resolver_sync.c; path = src/dns_resolver_sync.c; sourceTree = "<group>"; };
+		19376551114E8E84BEC1C119383D3EA1 /* hmac.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hmac.c; path = src/hmac.c; sourceTree = "<group>"; };
+		1A39B989B65950F101AA185D69805D37 /* Pods-Task3.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Task3.modulemap"; sourceTree = "<group>"; };
+		1A501ADAC27289CB6147E133F6234ADD /* srw_lock.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = srw_lock.h; path = inc/azure_c_shared_utility/srw_lock.h; sourceTree = "<group>"; };
+		1E55FDEE46E029FE0824D07A59B3B311 /* tcpsocketconnection_c.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tcpsocketconnection_c.h; path = inc/azure_c_shared_utility/tcpsocketconnection_c.h; sourceTree = "<group>"; };
+		1F9939B611FA0866A1092967E65B217A /* constmap.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = constmap.h; path = inc/azure_c_shared_utility/constmap.h; sourceTree = "<group>"; };
+		20F543DC837BABC600BF7770411A83B8 /* AzureIoTuMqtt-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "AzureIoTuMqtt-Info.plist"; sourceTree = "<group>"; };
+		216CAF0685808F5A4D881D27B7347533 /* AzureIoTuMqtt.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureIoTuMqtt.release.xcconfig; sourceTree = "<group>"; };
+		2175A446E0529394EF73C5D50768362C /* ws_url.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ws_url.h; path = inc/azure_c_shared_utility/ws_url.h; sourceTree = "<group>"; };
+		21B3505443DDDAB4667506942932C015 /* tlsio_appleios.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tlsio_appleios.h; path = inc/tlsio_appleios.h; sourceTree = "<group>"; };
+		23126E0D8F5872562E8B144C157BBBDB /* gb_stdio.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = gb_stdio.h; path = inc/azure_c_shared_utility/gb_stdio.h; sourceTree = "<group>"; };
+		2330F95001DFD37C48BAA0144CD48C8A /* uws_frame_encoder.c */ = {isa = PBXFileReference; includeInIndex = 1; name = uws_frame_encoder.c; path = src/uws_frame_encoder.c; sourceTree = "<group>"; };
+		24EBCA4C27B460242FB75DA810B45457 /* sha224.c */ = {isa = PBXFileReference; includeInIndex = 1; name = sha224.c; path = src/sha224.c; sourceTree = "<group>"; };
+		27293438322D9C4F881200A1F0455297 /* vector.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = vector.h; path = inc/azure_c_shared_utility/vector.h; sourceTree = "<group>"; };
+		2812C2D336705337528F89A5EE17C9F0 /* uws_client.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = uws_client.h; path = inc/azure_c_shared_utility/uws_client.h; sourceTree = "<group>"; };
+		284271A512078E7C992F0D77279107D3 /* gb_rand.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = gb_rand.h; path = inc/azure_c_shared_utility/gb_rand.h; sourceTree = "<group>"; };
+		289BA49F71EE248F1299D23F3E22CBC8 /* gballoc.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = gballoc.h; path = inc/azure_c_shared_utility/gballoc.h; sourceTree = "<group>"; };
+		29A2A13368ACDD8AE3F479C271C3D768 /* azure_base32.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = azure_base32.h; path = inc/azure_c_shared_utility/azure_base32.h; sourceTree = "<group>"; };
+		2B4CDA2D1C1113EB5672B32BB9DAD2CE /* threadapi.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = threadapi.h; path = inc/azure_c_shared_utility/threadapi.h; sourceTree = "<group>"; };
+		300EDC63F95F0BFB71E20257D98CA44F /* Pods-Task3-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Task3-acknowledgements.markdown"; sourceTree = "<group>"; };
+		30C41829470872722948229DB007B9A8 /* lock.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = lock.h; path = inc/azure_c_shared_utility/lock.h; sourceTree = "<group>"; };
+		31DE7739DFA783FD71257267342E92D1 /* memory_data.c */ = {isa = PBXFileReference; includeInIndex = 1; name = memory_data.c; path = src/memory_data.c; sourceTree = "<group>"; };
+		34D4EBB8F11A3D13BE367856DA2EBBDB /* constmap.c */ = {isa = PBXFileReference; includeInIndex = 1; name = constmap.c; path = src/constmap.c; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		39104BDE364E6CD85358FDCC086F9267 /* hmacsha256.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = hmacsha256.h; path = inc/azure_c_shared_utility/hmacsha256.h; sourceTree = "<group>"; };
+		3E61606313378248259108B47EBDAD5E /* tickcounter_linux.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tickcounter_linux.c; path = adapters/tickcounter_linux.c; sourceTree = "<group>"; };
+		3FF717ECB6AFBBCDA2921817DBAFCE3F /* gb_rand.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gb_rand.c; path = src/gb_rand.c; sourceTree = "<group>"; };
+		41384254C26B3CB296510F886BCB7B76 /* AzureIoTUtility-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "AzureIoTUtility-Info.plist"; sourceTree = "<group>"; };
+		42B8C967FB3AF457CD108135F5F2AF29 /* xlogging.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = xlogging.h; path = inc/azure_c_shared_utility/xlogging.h; sourceTree = "<group>"; };
+		44BFEC67B2550E2339993813DBED88DC /* mqttconst.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mqttconst.h; path = inc/azure_umqtt_c/mqttconst.h; sourceTree = "<group>"; };
+		4B1A81760A3848BA868D146D64125035 /* constbuffer_array.c */ = {isa = PBXFileReference; includeInIndex = 1; name = constbuffer_array.c; path = src/constbuffer_array.c; sourceTree = "<group>"; };
+		4BE03586DDEE3545C8BF286E5AEC46FC /* httpheaders.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = httpheaders.h; path = inc/azure_c_shared_utility/httpheaders.h; sourceTree = "<group>"; };
+		4C5901719FBE931D7B180ADDD94623DD /* optionhandler.c */ = {isa = PBXFileReference; includeInIndex = 1; name = optionhandler.c; path = src/optionhandler.c; sourceTree = "<group>"; };
+		4C5FF259B41C1DE94FF9DA62DD9D6E77 /* xio.c */ = {isa = PBXFileReference; includeInIndex = 1; name = xio.c; path = src/xio.c; sourceTree = "<group>"; };
+		4CBCDD099F97ECD0F6C6151CFDB1A995 /* uniqueid.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = uniqueid.h; path = inc/azure_c_shared_utility/uniqueid.h; sourceTree = "<group>"; };
+		4D3270799B5B9696D470F9126C72DF8A /* urlencode.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = urlencode.h; path = inc/azure_c_shared_utility/urlencode.h; sourceTree = "<group>"; };
+		4D55AA2DBFF94B269FFC7D4E67F6B975 /* Pods-Task3.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Task3.release.xcconfig"; sourceTree = "<group>"; };
+		4E757BC0513FDE0CA3133DCD2211CC61 /* optimize_size.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = optimize_size.h; path = inc/azure_c_shared_utility/optimize_size.h; sourceTree = "<group>"; };
+		510CBD39D0ABF5E4BCD1166E2BE37DB3 /* linux_time.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = linux_time.h; path = inc/linux_time.h; sourceTree = "<group>"; };
+		51599236B61570A8C33A1ABACFA0A1E0 /* buffer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = buffer.c; path = src/buffer.c; sourceTree = "<group>"; };
+		524781DD4907CFA2EBCFA775F444E70F /* AzureIoTUtility.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = AzureIoTUtility.modulemap; sourceTree = "<group>"; };
+		53B6A9C00DE14AC19A14F6A68C489044 /* mqtt_message.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mqtt_message.c; path = src/mqtt_message.c; sourceTree = "<group>"; };
+		5599EE70CF677C67D5B09DE35E864102 /* gb_time.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gb_time.c; path = src/gb_time.c; sourceTree = "<group>"; };
+		573B6B1D5AE2A49F81942DEE86776738 /* mqtt_client.c */ = {isa = PBXFileReference; includeInIndex = 1; name = mqtt_client.c; path = src/mqtt_client.c; sourceTree = "<group>"; };
+		5748497E08F9141ECE849AA82D7B0378 /* buffer_.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = buffer_.h; path = inc/azure_c_shared_utility/buffer_.h; sourceTree = "<group>"; };
+		57942587BF06B900953D172DE2FDC3BC /* wsio.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wsio.c; path = src/wsio.c; sourceTree = "<group>"; };
+		5971F06DFE78FA13DBC4A960A6CEDA5C /* AzureIoTuMqtt.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureIoTuMqtt.debug.xcconfig; sourceTree = "<group>"; };
+		5ABCB421C352A0D24ECFA3B948AE6535 /* AzureuMockC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureuMockC.debug.xcconfig; sourceTree = "<group>"; };
+		5D14192BAB6F2E74D13E5519A5C6A100 /* map.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = map.h; path = inc/azure_c_shared_utility/map.h; sourceTree = "<group>"; };
+		5E132026618EA1289DCA22719DC0E072 /* ws_url.c */ = {isa = PBXFileReference; includeInIndex = 1; name = ws_url.c; path = src/ws_url.c; sourceTree = "<group>"; };
+		5FE7224C8EAF73E4BF6C8E1FCDE0D9C8 /* sha384-512.c */ = {isa = PBXFileReference; includeInIndex = 1; name = "sha384-512.c"; path = "src/sha384-512.c"; sourceTree = "<group>"; };
+		611037CDBFAC697744ED9D85B0DF845F /* sastoken.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = sastoken.h; path = inc/azure_c_shared_utility/sastoken.h; sourceTree = "<group>"; };
+		61436484F8231266A43F362C5236A4D0 /* AzureMacroUtils.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureMacroUtils.release.xcconfig; sourceTree = "<group>"; };
+		6183B03E3B1401BE3AD9CD73DA0F48F3 /* string_tokenizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = string_tokenizer.h; path = inc/azure_c_shared_utility/string_tokenizer.h; sourceTree = "<group>"; };
+		639B5A5E0CFB19864FD69ACE3DA2808B /* sha.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = sha.h; path = inc/azure_c_shared_utility/sha.h; sourceTree = "<group>"; };
+		66FF0DE5A4943ED3C5F3F9B87BF21A69 /* httpapi.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = httpapi.h; path = inc/azure_c_shared_utility/httpapi.h; sourceTree = "<group>"; };
+		6891AC51184208B8AEB115ABFE6C88BD /* threadapi_pthreads.c */ = {isa = PBXFileReference; includeInIndex = 1; name = threadapi_pthreads.c; path = adapters/threadapi_pthreads.c; sourceTree = "<group>"; };
+		6AE5901B711D9B68F6B785A3E133DFD6 /* memory_data.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = memory_data.h; path = inc/azure_c_shared_utility/memory_data.h; sourceTree = "<group>"; };
+		6AEB6A834C7264DFD57ADE18A52ACF75 /* string_token.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = string_token.h; path = inc/azure_c_shared_utility/string_token.h; sourceTree = "<group>"; };
+		6C81BEFC7A612B9D3EF669BB68062528 /* tickcounter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tickcounter.h; path = inc/azure_c_shared_utility/tickcounter.h; sourceTree = "<group>"; };
+		6E206DCE0966C8EC239BC2BBC42AA291 /* constbuffer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = constbuffer.h; path = inc/azure_c_shared_utility/constbuffer.h; sourceTree = "<group>"; };
+		6E2E96F4DC632F5B75654A50AB883645 /* httpapiexsas.c */ = {isa = PBXFileReference; includeInIndex = 1; name = httpapiexsas.c; path = src/httpapiexsas.c; sourceTree = "<group>"; };
+		6FA025A87578EE1124B219EC49D9DB58 /* map.c */ = {isa = PBXFileReference; includeInIndex = 1; name = map.c; path = src/map.c; sourceTree = "<group>"; };
+		7351726AC24A8A5EF9A9E41CDACC7385 /* httpapiexsas.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = httpapiexsas.h; path = inc/azure_c_shared_utility/httpapiexsas.h; sourceTree = "<group>"; };
+		74BCDCE9B8F41D69C1B879B6E208BE8A /* xlogging.c */ = {isa = PBXFileReference; includeInIndex = 1; name = xlogging.c; path = src/xlogging.c; sourceTree = "<group>"; };
+		78B9D0B1EFCBB8CDD64B2BEE4F9684F5 /* AzureuMockC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureuMockC.release.xcconfig; sourceTree = "<group>"; };
+		792FEC2C745361CBE41B1CE582797770 /* strings_types.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = strings_types.h; path = inc/azure_c_shared_utility/strings_types.h; sourceTree = "<group>"; };
+		7974D63506EDB3E24731009D9A46DE5B /* constbuffer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = constbuffer.c; path = src/constbuffer.c; sourceTree = "<group>"; };
+		7A7B8C008D13821ED2625B12C4F78450 /* AzureIoTuMqtt */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = AzureIoTuMqtt; path = AzureIoTuMqtt.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D0785ADE986377F000523D50EE20BE4 /* uuid.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = uuid.h; path = inc/azure_c_shared_utility/uuid.h; sourceTree = "<group>"; };
+		7DF68D85BC5210DB5B4629BF5D38A564 /* Pods-Task3.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Task3.debug.xcconfig"; sourceTree = "<group>"; };
+		7E0C77A77A2DAE0CA398C1064C4F1BFD /* dns_resolver.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = dns_resolver.h; path = inc/azure_c_shared_utility/dns_resolver.h; sourceTree = "<group>"; };
+		7F4D019DD685DFBB29D482547919FEDE /* vector_types.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = vector_types.h; path = inc/azure_c_shared_utility/vector_types.h; sourceTree = "<group>"; };
+		818A0A165FBB2FF00D649A1590E062E6 /* utf8_checker.c */ = {isa = PBXFileReference; includeInIndex = 1; name = utf8_checker.c; path = src/utf8_checker.c; sourceTree = "<group>"; };
+		8233D85171664C2E97E190EBB41D35B3 /* mqtt_client.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mqtt_client.h; path = inc/azure_umqtt_c/mqtt_client.h; sourceTree = "<group>"; };
+		827CF1FD44E9521748471109D0371808 /* uniqueid_linux.c */ = {isa = PBXFileReference; includeInIndex = 1; name = uniqueid_linux.c; path = adapters/uniqueid_linux.c; sourceTree = "<group>"; };
+		8876A6A1CE6914D3133C197CDCD9EDD3 /* Pods-Task3-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Task3-acknowledgements.plist"; sourceTree = "<group>"; };
+		8971AD27D8FC022AD41857837AB439DF /* httpheaders.c */ = {isa = PBXFileReference; includeInIndex = 1; name = httpheaders.c; path = src/httpheaders.c; sourceTree = "<group>"; };
+		89F5D6D6BA4E6BC12ECA6D367B8344B8 /* singlylinkedlist.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = singlylinkedlist.h; path = inc/azure_c_shared_utility/singlylinkedlist.h; sourceTree = "<group>"; };
+		8B047BC39EF3D13684C187DE4A7A05DF /* refcount_os.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = refcount_os.h; path = inc/azure_c_shared_utility/refcount_os.h; sourceTree = "<group>"; };
+		8C762174EA467990BBD68AC7819AD57F /* vector.c */ = {isa = PBXFileReference; includeInIndex = 1; name = vector.c; path = src/vector.c; sourceTree = "<group>"; };
+		8DA4929CF92EA91D73BC5AE80CFF7A80 /* AzureIoTuMqtt-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AzureIoTuMqtt-prefix.pch"; sourceTree = "<group>"; };
+		8F6F338641134E4914F99E3259465C8C /* connection_string_parser.c */ = {isa = PBXFileReference; includeInIndex = 1; name = connection_string_parser.c; path = src/connection_string_parser.c; sourceTree = "<group>"; };
+		903CF0B7D48174AC59AF3832CCE88AAA /* azure_base32.c */ = {isa = PBXFileReference; includeInIndex = 1; name = azure_base32.c; path = src/azure_base32.c; sourceTree = "<group>"; };
+		90CA7CF28B71F0F2567160579BBA9717 /* gb_time.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = gb_time.h; path = inc/azure_c_shared_utility/gb_time.h; sourceTree = "<group>"; };
+		92368848A09FA3FD8DE739F7FBDCA2D2 /* Pods-Task3-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Task3-frameworks.sh"; sourceTree = "<group>"; };
+		96085E416DA16137C30AA9A1075DE9BC /* sha-private.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "sha-private.h"; path = "inc/azure_c_shared_utility/sha-private.h"; sourceTree = "<group>"; };
+		9802B328B2699C822A80E03CAFAB9310 /* strings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = strings.h; path = inc/azure_c_shared_utility/strings.h; sourceTree = "<group>"; };
+		986C24C6DC7854FDD7ECC4BDC0DEB451 /* agenttime.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = agenttime.h; path = inc/azure_c_shared_utility/agenttime.h; sourceTree = "<group>"; };
+		991138ABCFA2E1D22113E7FE0ECFCFD6 /* tlsio_appleios.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tlsio_appleios.c; path = "pal/ios-osx/tlsio_appleios.c"; sourceTree = "<group>"; };
+		99D04DB6AC391BA9C3781F67C5C1428C /* platform.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = platform.h; path = inc/azure_c_shared_utility/platform.h; sourceTree = "<group>"; };
+		9B0CE95BD29D74E175A1D18C832EC15D /* Pods-Task3-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Task3-Info.plist"; sourceTree = "<group>"; };
+		9C756883FE5751FD4A150EE51873C0EE /* sastoken.c */ = {isa = PBXFileReference; includeInIndex = 1; name = sastoken.c; path = src/sastoken.c; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E38FE9D415FE95334E84ED58FE31F6F /* socket_async_os.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = socket_async_os.h; path = inc/socket_async_os.h; sourceTree = "<group>"; };
+		9E93A36380958172485601A70D25E158 /* usha.c */ = {isa = PBXFileReference; includeInIndex = 1; name = usha.c; path = src/usha.c; sourceTree = "<group>"; };
+		9F580A565AA1E41678CEC37405819F63 /* httpapiex.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = httpapiex.h; path = inc/azure_c_shared_utility/httpapiex.h; sourceTree = "<group>"; };
+		A18A6E6E654BE8433188D9429AE70128 /* macro_utils_generated.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = macro_utils_generated.h; path = inc/azure_macro_utils/macro_utils_generated.h; sourceTree = "<group>"; };
+		A462EFF366400FDA40E848D2CD81BAFD /* linux_time.c */ = {isa = PBXFileReference; includeInIndex = 1; name = linux_time.c; path = adapters/linux_time.c; sourceTree = "<group>"; };
+		A485F2722495EB4ECFB71B7EA9546FA0 /* tlsio.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tlsio.h; path = inc/azure_c_shared_utility/tlsio.h; sourceTree = "<group>"; };
+		A5C09E0F641F5AC3CA7B93EDC2DF161B /* safe_math.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = safe_math.h; path = inc/azure_c_shared_utility/safe_math.h; sourceTree = "<group>"; };
+		A74D8CFC9F4EB6647B9F71BF5D15EF63 /* condition.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = condition.h; path = inc/azure_c_shared_utility/condition.h; sourceTree = "<group>"; };
+		A991C59A3969CE2C4A4AD0D666180D79 /* azure_base64.c */ = {isa = PBXFileReference; includeInIndex = 1; name = azure_base64.c; path = src/azure_base64.c; sourceTree = "<group>"; };
+		ABCEA95E17A783A5AE273A0DE244A648 /* const_defines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = const_defines.h; path = inc/azure_c_shared_utility/const_defines.h; sourceTree = "<group>"; };
+		AC815D82070F2B8DEBA75FC79BFFD7CE /* tlsio_options.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tlsio_options.h; path = inc/azure_c_shared_utility/tlsio_options.h; sourceTree = "<group>"; };
+		AC988967F6188E3D54E18C704F9E5D64 /* tlsio_options.c */ = {isa = PBXFileReference; includeInIndex = 1; name = tlsio_options.c; path = pal/tlsio_options.c; sourceTree = "<group>"; };
+		ACE0573F93BC449529DAAB452FFCA032 /* hmacsha256.c */ = {isa = PBXFileReference; includeInIndex = 1; name = hmacsha256.c; path = src/hmacsha256.c; sourceTree = "<group>"; };
+		AE77B717C0CD4E857977ECEBA83131E9 /* sha1.c */ = {isa = PBXFileReference; includeInIndex = 1; name = sha1.c; path = src/sha1.c; sourceTree = "<group>"; };
+		AF488B95528BCF44179EA5CEA1DCA68C /* macro_utils.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = macro_utils.h; path = inc/azure_macro_utils/macro_utils.h; sourceTree = "<group>"; };
+		AF55E7B377D1606D7D490350FEC95805 /* crt_abstractions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = crt_abstractions.h; path = inc/azure_c_shared_utility/crt_abstractions.h; sourceTree = "<group>"; };
+		B1F85E3F834DFE2BD20AD5DDF01CB425 /* gb_stdio.c */ = {isa = PBXFileReference; includeInIndex = 1; name = gb_stdio.c; path = src/gb_stdio.c; sourceTree = "<group>"; };
+		B2F807CD318413FBD3A0BD32EBE4BCDC /* shared_util_options.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = shared_util_options.h; path = inc/azure_c_shared_utility/shared_util_options.h; sourceTree = "<group>"; };
+		B40AA56448726A56A66D90A4F3A09212 /* AzureIoTuMqtt-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AzureIoTuMqtt-dummy.m"; sourceTree = "<group>"; };
+		B7EE1501B3FB754B36CC894F60DC23B3 /* connection_string_parser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = connection_string_parser.h; path = inc/azure_c_shared_utility/connection_string_parser.h; sourceTree = "<group>"; };
+		B896ACC1D3EB7C5A6FC473715BABBA4C /* mqtt_codec.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mqtt_codec.h; path = inc/azure_umqtt_c/mqtt_codec.h; sourceTree = "<group>"; };
+		BA5F5E0EF8C68648EB7898897FC475C8 /* tlsio_cyclonessl.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = tlsio_cyclonessl.h; path = inc/azure_c_shared_utility/tlsio_cyclonessl.h; sourceTree = "<group>"; };
+		BCC2778F8808BB3219133D3B136F22DE /* gbnetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = gbnetwork.h; path = inc/azure_c_shared_utility/gbnetwork.h; sourceTree = "<group>"; };
+		BDB01D09A83E31F5C12699E7D7A11E72 /* socketio.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = socketio.h; path = inc/azure_c_shared_utility/socketio.h; sourceTree = "<group>"; };
+		BE26005F84B47D992FE0D7F10A6AA894 /* agenttime.c */ = {isa = PBXFileReference; includeInIndex = 1; name = agenttime.c; path = pal/agenttime.c; sourceTree = "<group>"; };
+		BEBF41D20806931A29A93FFCB9BB4507 /* azure_base64.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = azure_base64.h; path = inc/azure_c_shared_utility/azure_base64.h; sourceTree = "<group>"; };
+		BED0F5B2984A073E993CF89310A559B4 /* singlylinkedlist.c */ = {isa = PBXFileReference; includeInIndex = 1; name = singlylinkedlist.c; path = src/singlylinkedlist.c; sourceTree = "<group>"; };
+		BF4D90B7EF6DC2071098D722AA796BE9 /* AzureIoTUtility-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AzureIoTUtility-prefix.pch"; sourceTree = "<group>"; };
+		C0408381F23C48A91672B1EEBFD41A97 /* xio.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = xio.h; path = inc/azure_c_shared_utility/xio.h; sourceTree = "<group>"; };
+		C0E5495174461D65BDF504FD85168FDC /* AzureIoTUtility.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureIoTUtility.debug.xcconfig; sourceTree = "<group>"; };
+		C170B3E2DA052B536107572EE98A04C8 /* urlencode.c */ = {isa = PBXFileReference; includeInIndex = 1; name = urlencode.c; path = src/urlencode.c; sourceTree = "<group>"; };
+		C2F4FD5EF2F8F76AF14B1CC8AE343B41 /* envvariable.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = envvariable.h; path = inc/azure_c_shared_utility/envvariable.h; sourceTree = "<group>"; };
+		C9F20B32372B8A7D186432DCD8979846 /* consolelogger.c */ = {isa = PBXFileReference; includeInIndex = 1; name = consolelogger.c; path = src/consolelogger.c; sourceTree = "<group>"; };
+		D0A7B45EE22A8B2AEAC95C786F2F3BE4 /* AzureIoTUtility-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AzureIoTUtility-dummy.m"; sourceTree = "<group>"; };
+		D1F67C6E95DBA011B0377F5364A41724 /* wsio.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = wsio.h; path = inc/azure_c_shared_utility/wsio.h; sourceTree = "<group>"; };
+		D2C38D0FDB254910430EE7EB58FE6443 /* utf8_checker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = utf8_checker.h; path = inc/azure_c_shared_utility/utf8_checker.h; sourceTree = "<group>"; };
+		D68563136D03DE2F3F9D386BACD8EFEF /* uws_frame_encoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = uws_frame_encoder.h; path = inc/azure_c_shared_utility/uws_frame_encoder.h; sourceTree = "<group>"; };
+		D7595DEBB7AFB5836C3B16B8440AAA8F /* string_token.c */ = {isa = PBXFileReference; includeInIndex = 1; name = string_token.c; path = src/string_token.c; sourceTree = "<group>"; };
+		D8623C02289A72BAD79AFE32223A42D3 /* uuid.c */ = {isa = PBXFileReference; includeInIndex = 1; name = uuid.c; path = src/uuid.c; sourceTree = "<group>"; };
+		D8871714B8B158783C052C8DA778E2CC /* constbuffer_array.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = constbuffer_array.h; path = inc/azure_c_shared_utility/constbuffer_array.h; sourceTree = "<group>"; };
+		D9FF6DD00CF6B296BDA375E8E5D137E0 /* constbuffer_array_batcher.c */ = {isa = PBXFileReference; includeInIndex = 1; name = constbuffer_array_batcher.c; path = src/constbuffer_array_batcher.c; sourceTree = "<group>"; };
+		DDA0877CFC53A44FD516530C1E831614 /* string_tokenizer_types.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = string_tokenizer_types.h; path = inc/azure_c_shared_utility/string_tokenizer_types.h; sourceTree = "<group>"; };
+		DEDFC7D96B7BC6868011269A778608F3 /* optionhandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = optionhandler.h; path = inc/azure_c_shared_utility/optionhandler.h; sourceTree = "<group>"; };
+		DF2FA15152288F47D938005EF003A514 /* consolelogger.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = consolelogger.h; path = inc/azure_c_shared_utility/consolelogger.h; sourceTree = "<group>"; };
+		DF56AA7CA001A7E844F66DC264B00160 /* refcount.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = refcount.h; path = inc/azure_c_shared_utility/refcount.h; sourceTree = "<group>"; };
+		DF72FCB9046DA75B164B325720F6156E /* AzureIoTUtility */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = AzureIoTUtility; path = AzureIoTUtility.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFA76BE0E44BF759873373D9083E13D7 /* vector_types_internal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = vector_types_internal.h; path = inc/azure_c_shared_utility/vector_types_internal.h; sourceTree = "<group>"; };
+		E064778FFD726A4DA36C49DF5517CD8B /* Pods-Task3-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Task3-dummy.m"; sourceTree = "<group>"; };
+		E166CB3D5313CB364AC60C0C51FA443E /* Pods-Task3 */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Task3"; path = Pods_Task3.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2FA0E6E7392DF144D8C3121FCBF35B6 /* Pods-Task3-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Task3-umbrella.h"; sourceTree = "<group>"; };
+		EB64155DA8E93E0CA0C1B573CDD73AFB /* mqtt_message.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = mqtt_message.h; path = inc/azure_umqtt_c/mqtt_message.h; sourceTree = "<group>"; };
+		EDC8FD1459A8D2047E892B2E298543A8 /* httpapiex.c */ = {isa = PBXFileReference; includeInIndex = 1; name = httpapiex.c; path = src/httpapiex.c; sourceTree = "<group>"; };
+		EF9F2CE95A7CFBBB9D230900C651BAC8 /* crt_abstractions.c */ = {isa = PBXFileReference; includeInIndex = 1; name = crt_abstractions.c; path = src/crt_abstractions.c; sourceTree = "<group>"; };
+		F173869D13BE77F501165A06B88F650D /* httpapi_compact.c */ = {isa = PBXFileReference; includeInIndex = 1; name = httpapi_compact.c; path = adapters/httpapi_compact.c; sourceTree = "<group>"; };
+		F4DEFBB6CC042B6A22E4C376804EFB0E /* platform_appleios.c */ = {isa = PBXFileReference; includeInIndex = 1; name = platform_appleios.c; path = "pal/ios-osx/platform_appleios.c"; sourceTree = "<group>"; };
+		F5BBD55055299B980E55CE3F3BF54758 /* lock_pthreads.c */ = {isa = PBXFileReference; includeInIndex = 1; name = lock_pthreads.c; path = adapters/lock_pthreads.c; sourceTree = "<group>"; };
+		F7C90C640C94B941A317E01D036C2885 /* umock_c_prod.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = umock_c_prod.h; path = inc/umock_c/umock_c_prod.h; sourceTree = "<group>"; };
+		FA917ADF070147907E860FACB2B8CB05 /* AzureIoTUtility.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AzureIoTUtility.release.xcconfig; sourceTree = "<group>"; };
+		FB0E957C11FA5030B40051912526F4C0 /* hmac.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = hmac.h; path = inc/azure_c_shared_utility/hmac.h; sourceTree = "<group>"; };
+		FF243048820F88F7FFFC28D97F2E9E6E /* http_proxy_io.c */ = {isa = PBXFileReference; includeInIndex = 1; name = http_proxy_io.c; path = src/http_proxy_io.c; sourceTree = "<group>"; };
+		FFF5924F9977C8E2261E34FD34EDEE5D /* string_tokenizer.c */ = {isa = PBXFileReference; includeInIndex = 1; name = string_tokenizer.c; path = src/string_tokenizer.c; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		553ECF5C0D1B6A049142D034E846E7F2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1B1BFA89250F25162696C5354037173 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		893CD04E8ED9354E026893BFEC9B4746 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2FC9DC73B7B4667F2F1AA55FFC8F3055 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC403D8D035B9EFCA446A5CDC33B857D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				020D7C0D9678506D76FCA6409E770D44 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E5F15BCAB58BBC82012542E5DA71E47 /* AzureMacroUtils */ = {
+			isa = PBXGroup;
+			children = (
+				AF488B95528BCF44179EA5CEA1DCA68C /* macro_utils.h */,
+				A18A6E6E654BE8433188D9429AE70128 /* macro_utils_generated.h */,
+				680703F158749BBD86925B34C4120DEE /* Support Files */,
+			);
+			name = AzureMacroUtils;
+			path = AzureMacroUtils;
+			sourceTree = "<group>";
+		};
+		32D7C54E57210D3FCCDE067F44C06BDF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A7B8C008D13821ED2625B12C4F78450 /* AzureIoTuMqtt */,
+				DF72FCB9046DA75B164B325720F6156E /* AzureIoTUtility */,
+				E166CB3D5313CB364AC60C0C51FA443E /* Pods-Task3 */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5461B99A8664F83BE7E3DEE0DF065FF8 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				111251BCF70B3DD3A243B77CE5279EF5 /* AzureIoTuMqtt.modulemap */,
+				B40AA56448726A56A66D90A4F3A09212 /* AzureIoTuMqtt-dummy.m */,
+				20F543DC837BABC600BF7770411A83B8 /* AzureIoTuMqtt-Info.plist */,
+				8DA4929CF92EA91D73BC5AE80CFF7A80 /* AzureIoTuMqtt-prefix.pch */,
+				5971F06DFE78FA13DBC4A960A6CEDA5C /* AzureIoTuMqtt.debug.xcconfig */,
+				216CAF0685808F5A4D881D27B7347533 /* AzureIoTuMqtt.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AzureIoTuMqtt";
+			sourceTree = "<group>";
+		};
+		680703F158749BBD86925B34C4120DEE /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				104106EB6A7C7D63DD0E1F89ABB1C9E7 /* AzureMacroUtils.debug.xcconfig */,
+				61436484F8231266A43F362C5236A4D0 /* AzureMacroUtils.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AzureMacroUtils";
+			sourceTree = "<group>";
+		};
+		7A536B5380C4974B37F29B43B20316AB /* AzureIoTUtility */ = {
+			isa = PBXGroup;
+			children = (
+				BE26005F84B47D992FE0D7F10A6AA894 /* agenttime.c */,
+				986C24C6DC7854FDD7ECC4BDC0DEB451 /* agenttime.h */,
+				903CF0B7D48174AC59AF3832CCE88AAA /* azure_base32.c */,
+				29A2A13368ACDD8AE3F479C271C3D768 /* azure_base32.h */,
+				A991C59A3969CE2C4A4AD0D666180D79 /* azure_base64.c */,
+				BEBF41D20806931A29A93FFCB9BB4507 /* azure_base64.h */,
+				51599236B61570A8C33A1ABACFA0A1E0 /* buffer.c */,
+				5748497E08F9141ECE849AA82D7B0378 /* buffer_.h */,
+				A74D8CFC9F4EB6647B9F71BF5D15EF63 /* condition.h */,
+				8F6F338641134E4914F99E3259465C8C /* connection_string_parser.c */,
+				B7EE1501B3FB754B36CC894F60DC23B3 /* connection_string_parser.h */,
+				C9F20B32372B8A7D186432DCD8979846 /* consolelogger.c */,
+				DF2FA15152288F47D938005EF003A514 /* consolelogger.h */,
+				ABCEA95E17A783A5AE273A0DE244A648 /* const_defines.h */,
+				7974D63506EDB3E24731009D9A46DE5B /* constbuffer.c */,
+				6E206DCE0966C8EC239BC2BBC42AA291 /* constbuffer.h */,
+				4B1A81760A3848BA868D146D64125035 /* constbuffer_array.c */,
+				D8871714B8B158783C052C8DA778E2CC /* constbuffer_array.h */,
+				D9FF6DD00CF6B296BDA375E8E5D137E0 /* constbuffer_array_batcher.c */,
+				12FFC615FABD1FBF3C9B969DF229D344 /* constbuffer_array_batcher.h */,
+				34D4EBB8F11A3D13BE367856DA2EBBDB /* constmap.c */,
+				1F9939B611FA0866A1092967E65B217A /* constmap.h */,
+				EF9F2CE95A7CFBBB9D230900C651BAC8 /* crt_abstractions.c */,
+				AF55E7B377D1606D7D490350FEC95805 /* crt_abstractions.h */,
+				7E0C77A77A2DAE0CA398C1064C4F1BFD /* dns_resolver.h */,
+				18EA7849CAC297AB1FBC4EED17DD9A6A /* dns_resolver_sync.c */,
+				00663A00F6144C2B74F6119878BB8949 /* doublylinkedlist.c */,
+				0E3027B0B4320D15D986D31F8C612D89 /* doublylinkedlist.h */,
+				C2F4FD5EF2F8F76AF14B1CC8AE343B41 /* envvariable.h */,
+				3FF717ECB6AFBBCDA2921817DBAFCE3F /* gb_rand.c */,
+				284271A512078E7C992F0D77279107D3 /* gb_rand.h */,
+				B1F85E3F834DFE2BD20AD5DDF01CB425 /* gb_stdio.c */,
+				23126E0D8F5872562E8B144C157BBBDB /* gb_stdio.h */,
+				5599EE70CF677C67D5B09DE35E864102 /* gb_time.c */,
+				90CA7CF28B71F0F2567160579BBA9717 /* gb_time.h */,
+				289BA49F71EE248F1299D23F3E22CBC8 /* gballoc.h */,
+				BCC2778F8808BB3219133D3B136F22DE /* gbnetwork.h */,
+				19376551114E8E84BEC1C119383D3EA1 /* hmac.c */,
+				FB0E957C11FA5030B40051912526F4C0 /* hmac.h */,
+				ACE0573F93BC449529DAAB452FFCA032 /* hmacsha256.c */,
+				39104BDE364E6CD85358FDCC086F9267 /* hmacsha256.h */,
+				FF243048820F88F7FFFC28D97F2E9E6E /* http_proxy_io.c */,
+				0577C72DC767D70F41C1394E708104F4 /* http_proxy_io.h */,
+				66FF0DE5A4943ED3C5F3F9B87BF21A69 /* httpapi.h */,
+				F173869D13BE77F501165A06B88F650D /* httpapi_compact.c */,
+				EDC8FD1459A8D2047E892B2E298543A8 /* httpapiex.c */,
+				9F580A565AA1E41678CEC37405819F63 /* httpapiex.h */,
+				6E2E96F4DC632F5B75654A50AB883645 /* httpapiexsas.c */,
+				7351726AC24A8A5EF9A9E41CDACC7385 /* httpapiexsas.h */,
+				8971AD27D8FC022AD41857837AB439DF /* httpheaders.c */,
+				4BE03586DDEE3545C8BF286E5AEC46FC /* httpheaders.h */,
+				A462EFF366400FDA40E848D2CD81BAFD /* linux_time.c */,
+				510CBD39D0ABF5E4BCD1166E2BE37DB3 /* linux_time.h */,
+				30C41829470872722948229DB007B9A8 /* lock.h */,
+				F5BBD55055299B980E55CE3F3BF54758 /* lock_pthreads.c */,
+				6FA025A87578EE1124B219EC49D9DB58 /* map.c */,
+				5D14192BAB6F2E74D13E5519A5C6A100 /* map.h */,
+				31DE7739DFA783FD71257267342E92D1 /* memory_data.c */,
+				6AE5901B711D9B68F6B785A3E133DFD6 /* memory_data.h */,
+				4E757BC0513FDE0CA3133DCD2211CC61 /* optimize_size.h */,
+				4C5901719FBE931D7B180ADDD94623DD /* optionhandler.c */,
+				DEDFC7D96B7BC6868011269A778608F3 /* optionhandler.h */,
+				99D04DB6AC391BA9C3781F67C5C1428C /* platform.h */,
+				F4DEFBB6CC042B6A22E4C376804EFB0E /* platform_appleios.c */,
+				DF56AA7CA001A7E844F66DC264B00160 /* refcount.h */,
+				8B047BC39EF3D13684C187DE4A7A05DF /* refcount_os.h */,
+				A5C09E0F641F5AC3CA7B93EDC2DF161B /* safe_math.h */,
+				9C756883FE5751FD4A150EE51873C0EE /* sastoken.c */,
+				611037CDBFAC697744ED9D85B0DF845F /* sastoken.h */,
+				639B5A5E0CFB19864FD69ACE3DA2808B /* sha.h */,
+				96085E416DA16137C30AA9A1075DE9BC /* sha-private.h */,
+				AE77B717C0CD4E857977ECEBA83131E9 /* sha1.c */,
+				24EBCA4C27B460242FB75DA810B45457 /* sha224.c */,
+				5FE7224C8EAF73E4BF6C8E1FCDE0D9C8 /* sha384-512.c */,
+				B2F807CD318413FBD3A0BD32EBE4BCDC /* shared_util_options.h */,
+				BED0F5B2984A073E993CF89310A559B4 /* singlylinkedlist.c */,
+				89F5D6D6BA4E6BC12ECA6D367B8344B8 /* singlylinkedlist.h */,
+				9E38FE9D415FE95334E84ED58FE31F6F /* socket_async_os.h */,
+				BDB01D09A83E31F5C12699E7D7A11E72 /* socketio.h */,
+				1A501ADAC27289CB6147E133F6234ADD /* srw_lock.h */,
+				D7595DEBB7AFB5836C3B16B8440AAA8F /* string_token.c */,
+				6AEB6A834C7264DFD57ADE18A52ACF75 /* string_token.h */,
+				FFF5924F9977C8E2261E34FD34EDEE5D /* string_tokenizer.c */,
+				6183B03E3B1401BE3AD9CD73DA0F48F3 /* string_tokenizer.h */,
+				DDA0877CFC53A44FD516530C1E831614 /* string_tokenizer_types.h */,
+				05D0402E4C14029CCE59F4202F0A4D85 /* strings.c */,
+				9802B328B2699C822A80E03CAFAB9310 /* strings.h */,
+				792FEC2C745361CBE41B1CE582797770 /* strings_types.h */,
+				1E55FDEE46E029FE0824D07A59B3B311 /* tcpsocketconnection_c.h */,
+				2B4CDA2D1C1113EB5672B32BB9DAD2CE /* threadapi.h */,
+				6891AC51184208B8AEB115ABFE6C88BD /* threadapi_pthreads.c */,
+				6C81BEFC7A612B9D3EF669BB68062528 /* tickcounter.h */,
+				3E61606313378248259108B47EBDAD5E /* tickcounter_linux.c */,
+				A485F2722495EB4ECFB71B7EA9546FA0 /* tlsio.h */,
+				991138ABCFA2E1D22113E7FE0ECFCFD6 /* tlsio_appleios.c */,
+				21B3505443DDDAB4667506942932C015 /* tlsio_appleios.h */,
+				BA5F5E0EF8C68648EB7898897FC475C8 /* tlsio_cyclonessl.h */,
+				AC988967F6188E3D54E18C704F9E5D64 /* tlsio_options.c */,
+				AC815D82070F2B8DEBA75FC79BFFD7CE /* tlsio_options.h */,
+				4CBCDD099F97ECD0F6C6151CFDB1A995 /* uniqueid.h */,
+				827CF1FD44E9521748471109D0371808 /* uniqueid_linux.c */,
+				C170B3E2DA052B536107572EE98A04C8 /* urlencode.c */,
+				4D3270799B5B9696D470F9126C72DF8A /* urlencode.h */,
+				9E93A36380958172485601A70D25E158 /* usha.c */,
+				818A0A165FBB2FF00D649A1590E062E6 /* utf8_checker.c */,
+				D2C38D0FDB254910430EE7EB58FE6443 /* utf8_checker.h */,
+				D8623C02289A72BAD79AFE32223A42D3 /* uuid.c */,
+				7D0785ADE986377F000523D50EE20BE4 /* uuid.h */,
+				0CC0DEC7795FB53C24595969327D1FF3 /* uws_client.c */,
+				2812C2D336705337528F89A5EE17C9F0 /* uws_client.h */,
+				2330F95001DFD37C48BAA0144CD48C8A /* uws_frame_encoder.c */,
+				D68563136D03DE2F3F9D386BACD8EFEF /* uws_frame_encoder.h */,
+				8C762174EA467990BBD68AC7819AD57F /* vector.c */,
+				27293438322D9C4F881200A1F0455297 /* vector.h */,
+				7F4D019DD685DFBB29D482547919FEDE /* vector_types.h */,
+				DFA76BE0E44BF759873373D9083E13D7 /* vector_types_internal.h */,
+				5E132026618EA1289DCA22719DC0E072 /* ws_url.c */,
+				2175A446E0529394EF73C5D50768362C /* ws_url.h */,
+				57942587BF06B900953D172DE2FDC3BC /* wsio.c */,
+				D1F67C6E95DBA011B0377F5364A41724 /* wsio.h */,
+				4C5FF259B41C1DE94FF9DA62DD9D6E77 /* xio.c */,
+				C0408381F23C48A91672B1EEBFD41A97 /* xio.h */,
+				74BCDCE9B8F41D69C1B879B6E208BE8A /* xlogging.c */,
+				42B8C967FB3AF457CD108135F5F2AF29 /* xlogging.h */,
+				949E19AB44C94D7920577DCF9963AE0C /* Support Files */,
+			);
+			name = AzureIoTUtility;
+			path = AzureIoTUtility;
+			sourceTree = "<group>";
+		};
+		949E19AB44C94D7920577DCF9963AE0C /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				524781DD4907CFA2EBCFA775F444E70F /* AzureIoTUtility.modulemap */,
+				D0A7B45EE22A8B2AEAC95C786F2F3BE4 /* AzureIoTUtility-dummy.m */,
+				41384254C26B3CB296510F886BCB7B76 /* AzureIoTUtility-Info.plist */,
+				BF4D90B7EF6DC2071098D722AA796BE9 /* AzureIoTUtility-prefix.pch */,
+				C0E5495174461D65BDF504FD85168FDC /* AzureIoTUtility.debug.xcconfig */,
+				FA917ADF070147907E860FACB2B8CB05 /* AzureIoTUtility.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AzureIoTUtility";
+			sourceTree = "<group>";
+		};
+		99CF6BB8F5001E6FAD85EA2B6EF8403F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5ABCB421C352A0D24ECFA3B948AE6535 /* AzureuMockC.debug.xcconfig */,
+				78B9D0B1EFCBB8CDD64B2BEE4F9684F5 /* AzureuMockC.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AzureuMockC";
+			sourceTree = "<group>";
+		};
+		B772CC4BB6B4C9844EAE3E7318B9838D /* AzureuMockC */ = {
+			isa = PBXGroup;
+			children = (
+				F7C90C640C94B941A317E01D036C2885 /* umock_c_prod.h */,
+				99CF6BB8F5001E6FAD85EA2B6EF8403F /* Support Files */,
+			);
+			name = AzureuMockC;
+			path = AzureuMockC;
+			sourceTree = "<group>";
+		};
+		C44654895D529384C355A4A46B1F01F9 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				ECE7B79632B00A4D073A3A754ADF724A /* Pods-Task3 */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				EB3164CA52A4004D93CD195895E8060A /* Pods */,
+				32D7C54E57210D3FCCDE067F44C06BDF /* Products */,
+				C44654895D529384C355A4A46B1F01F9 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D149E16DD139C9F2FA3D0580DE478F52 /* AzureIoTuMqtt */ = {
+			isa = PBXGroup;
+			children = (
+				573B6B1D5AE2A49F81942DEE86776738 /* mqtt_client.c */,
+				8233D85171664C2E97E190EBB41D35B3 /* mqtt_client.h */,
+				093EB1B4D17846B89C6C21F73972B4DE /* mqtt_codec.c */,
+				B896ACC1D3EB7C5A6FC473715BABBA4C /* mqtt_codec.h */,
+				53B6A9C00DE14AC19A14F6A68C489044 /* mqtt_message.c */,
+				EB64155DA8E93E0CA0C1B573CDD73AFB /* mqtt_message.h */,
+				44BFEC67B2550E2339993813DBED88DC /* mqttconst.h */,
+				5461B99A8664F83BE7E3DEE0DF065FF8 /* Support Files */,
+			);
+			name = AzureIoTuMqtt;
+			path = AzureIoTuMqtt;
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		EB3164CA52A4004D93CD195895E8060A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D149E16DD139C9F2FA3D0580DE478F52 /* AzureIoTuMqtt */,
+				7A536B5380C4974B37F29B43B20316AB /* AzureIoTUtility */,
+				0E5F15BCAB58BBC82012542E5DA71E47 /* AzureMacroUtils */,
+				B772CC4BB6B4C9844EAE3E7318B9838D /* AzureuMockC */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		ECE7B79632B00A4D073A3A754ADF724A /* Pods-Task3 */ = {
+			isa = PBXGroup;
+			children = (
+				1A39B989B65950F101AA185D69805D37 /* Pods-Task3.modulemap */,
+				300EDC63F95F0BFB71E20257D98CA44F /* Pods-Task3-acknowledgements.markdown */,
+				8876A6A1CE6914D3133C197CDCD9EDD3 /* Pods-Task3-acknowledgements.plist */,
+				E064778FFD726A4DA36C49DF5517CD8B /* Pods-Task3-dummy.m */,
+				92368848A09FA3FD8DE739F7FBDCA2D2 /* Pods-Task3-frameworks.sh */,
+				9B0CE95BD29D74E175A1D18C832EC15D /* Pods-Task3-Info.plist */,
+				E2FA0E6E7392DF144D8C3121FCBF35B6 /* Pods-Task3-umbrella.h */,
+				7DF68D85BC5210DB5B4629BF5D38A564 /* Pods-Task3.debug.xcconfig */,
+				4D55AA2DBFF94B269FFC7D4E67F6B975 /* Pods-Task3.release.xcconfig */,
+			);
+			name = "Pods-Task3";
+			path = "Target Support Files/Pods-Task3";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		4C6D494FFD4407CDAEF685FD9E88A4F3 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB5673520FCD10A598FA13F36792CFA2 /* agenttime.h in Headers */,
+				265766AAA1C572F19E00FD4103CD94F5 /* azure_base32.h in Headers */,
+				EF27AFCE305DE49C7ED6207CAF8D3B41 /* azure_base64.h in Headers */,
+				D6A25AE4FF27C824A945C015BF7C9ACA /* buffer_.h in Headers */,
+				2DF5A901EF6C991D652D60585B02C0BD /* condition.h in Headers */,
+				20BA651591D0DD5188FB016CF0669D7F /* connection_string_parser.h in Headers */,
+				9C044B050C859B6A89F8B906EDC303CF /* consolelogger.h in Headers */,
+				382ABF75F0E31A74E794B2E1B8680E23 /* const_defines.h in Headers */,
+				BBB95D78D1AFB79021E23E4BC5B1B59B /* constbuffer.h in Headers */,
+				0BFFDF6DB46394AD036B19FDA3962ABF /* constbuffer_array.h in Headers */,
+				B3A9611011B4EC730FA3AA41205CCFC4 /* constbuffer_array_batcher.h in Headers */,
+				A98FF6C02F6FCB3C0027A6BEA5CB2AA1 /* constmap.h in Headers */,
+				40063A715523D0D7604AF1F72FC5D372 /* crt_abstractions.h in Headers */,
+				0455F59BD715734FA3DFBEDA84D7D17F /* dns_resolver.h in Headers */,
+				42C196EFD4F3917EECFE80AFD16E0287 /* doublylinkedlist.h in Headers */,
+				71BADA9523373D0FD9294116C681559B /* envvariable.h in Headers */,
+				2CEDE0686F88C336F9DE3AA8AD475863 /* gb_rand.h in Headers */,
+				7E5D50B678372B63A42D7232075324A1 /* gb_stdio.h in Headers */,
+				ED5A97BC0B1C29ED70C9C9B663F3254B /* gb_time.h in Headers */,
+				1E73DB1C962B770E6F6B3BC53DC90610 /* gballoc.h in Headers */,
+				BD8CBF7D863E5DCE669114CE5E93DB55 /* gbnetwork.h in Headers */,
+				9DA3BA9F275178ACDF72AB7C2E24B207 /* hmac.h in Headers */,
+				5E5898833BE63C35906F6BEDBA0FAB22 /* hmacsha256.h in Headers */,
+				328786A4AFCFF24A0092A879FE8F06C1 /* http_proxy_io.h in Headers */,
+				11CF272647FC363C1E4298A5880E1F2E /* httpapi.h in Headers */,
+				E74DCE3051ACC90AB5A818053FECBBEE /* httpapiex.h in Headers */,
+				C53BEDF424DA4D8182E1AF6E928AA126 /* httpapiexsas.h in Headers */,
+				31D121890591C65E4394A2559934920A /* httpheaders.h in Headers */,
+				0578835EC1F404E6B799C8DA041EAFA6 /* linux_time.h in Headers */,
+				8B6BA8D4A8E1E08388844B5DD84319FB /* lock.h in Headers */,
+				547F9FB9722CFEC828C1BC4A7D423D96 /* map.h in Headers */,
+				F37898A4020D35B0596D6AEAEA7C271B /* memory_data.h in Headers */,
+				5AABBDFA4B1BF71815D38FA619399C60 /* optimize_size.h in Headers */,
+				C5FA50FD311968E7E52E9913B9BA81DC /* optionhandler.h in Headers */,
+				C6C6B29B863C232817644BBC0DC50AC1 /* platform.h in Headers */,
+				4B1E32759A11CF46AD729D110FE25BF4 /* refcount.h in Headers */,
+				364A4D72050AE1EB416D40E9ABD8A981 /* refcount_os.h in Headers */,
+				B5D995158BE50C999D4ECC56AD2CDD36 /* safe_math.h in Headers */,
+				A0C2DBF910DD1E0698D69A438D4814AC /* sastoken.h in Headers */,
+				E09069CBD99641C25E37C1A4BC51B6BB /* sha.h in Headers */,
+				36B201C6FD490BB6B5BEB34099C2324C /* sha-private.h in Headers */,
+				1B036CA7332BCE042899B4CB38B49AC0 /* shared_util_options.h in Headers */,
+				5113CF62F7D1F787B578F6F8293219E3 /* singlylinkedlist.h in Headers */,
+				87CFA8C0A47577BA640448E548C64489 /* socket_async_os.h in Headers */,
+				AE754E309CDCD55BA61E2C80662BA71E /* socketio.h in Headers */,
+				A50F3ADC305FCF62C90B812A0E4AE68F /* srw_lock.h in Headers */,
+				F39E6FA4E6EF8D4B9B7C6B44138A87D3 /* string_token.h in Headers */,
+				8994A0EE4F2E432F11EF8AB6E26ABA09 /* string_tokenizer.h in Headers */,
+				2632EFC7DF01F9D0380726BDC8A14F46 /* string_tokenizer_types.h in Headers */,
+				C1C579ABBACC2BFC233F0207C4C4257E /* strings.h in Headers */,
+				F85B70FF7806D800EF89EE6E9F745CBD /* strings_types.h in Headers */,
+				951B376FCEC5763EFE96A8DA3AB758C8 /* tcpsocketconnection_c.h in Headers */,
+				F1F43DFC37FCF2603EDCF5C0D54741A3 /* threadapi.h in Headers */,
+				01A9BFD6D1CCF4471A09D21CF913E69A /* tickcounter.h in Headers */,
+				482E096CDAC4FB7135EE794F1346166C /* tlsio.h in Headers */,
+				71A87B4B5CA076920716D4313592E167 /* tlsio_appleios.h in Headers */,
+				EE63A512A2F54EAC66F6C57D3F3BA861 /* tlsio_cyclonessl.h in Headers */,
+				E4469E3E9D3D17068A467492313DD7F3 /* tlsio_options.h in Headers */,
+				5901D89CC281AFEAD8DFF425A96E6735 /* uniqueid.h in Headers */,
+				25FE8664AD790C2705EE3F689340A089 /* urlencode.h in Headers */,
+				C8C4C4DFE6B739B609D9965D014783FC /* utf8_checker.h in Headers */,
+				45C5BD82ED8A5820F0D40547B78C7AFC /* uuid.h in Headers */,
+				F3F5CD75D5C6971E0BACD8F385DD6B57 /* uws_client.h in Headers */,
+				249E4480A4BEF5810E2AE9821647A591 /* uws_frame_encoder.h in Headers */,
+				BF10C252124644AC83203645A5E01008 /* vector.h in Headers */,
+				A6CB864824A0258957D80390D4E6366B /* vector_types.h in Headers */,
+				799594BC0B16FBE824A479ED58AD45BD /* vector_types_internal.h in Headers */,
+				6D6185C5DE5FF123000FC84B71F11AD4 /* ws_url.h in Headers */,
+				5E33F23B47C8171BFABA708E6C8D55A5 /* wsio.h in Headers */,
+				F7593FDC28FCCD755914BB6713C39CC7 /* xio.h in Headers */,
+				6646A3B6C8290BDD58DEE29AECF10EB8 /* xlogging.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96406777FE0438A479D26601D5EBDEFE /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06BEF1E6D95092D1F1278FF9CFE2BF89 /* Pods-Task3-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C066407FAE44A8A798ED0A52136C220F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				799AE098FB1BA59E68BAF058D0F4E4FC /* mqtt_client.h in Headers */,
+				766E9D4ED459201B26D56343898DBAC8 /* mqtt_codec.h in Headers */,
+				4B346954013093E92C997651ADA5A918 /* mqtt_message.h in Headers */,
+				B480DA7A4A635B68490B87229DB2C7BD /* mqttconst.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0BD06B5E55D97C27F3898036A0B737B0 /* AzureIoTuMqtt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0E953EA5301734BDE4E083C0484644A9 /* Build configuration list for PBXNativeTarget "AzureIoTuMqtt" */;
+			buildPhases = (
+				C066407FAE44A8A798ED0A52136C220F /* Headers */,
+				AFE3DA638E6090D064DC0EA2047F0B6A /* Copy azure_umqtt_c Public Headers */,
+				7435CB0A3A1C54B1B2B19710E76104E1 /* Sources */,
+				893CD04E8ED9354E026893BFEC9B4746 /* Frameworks */,
+				7B7DAEF906BCBE1AF12B1FB55B2D4C75 /* Resources */,
+				FD7EFD73A8DB91B3407E43602E745174 /* Create Symlinks to Header Folders */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				388E19A443573DD9CA54342037FE389B /* PBXTargetDependency */,
+				2555BFE0AF069227B30040EF689F8EEC /* PBXTargetDependency */,
+				D923C35DFACB95AE1279D4A28A6FBEBD /* PBXTargetDependency */,
+			);
+			name = AzureIoTuMqtt;
+			productName = AzureIoTuMqtt;
+			productReference = 7A7B8C008D13821ED2625B12C4F78450 /* AzureIoTuMqtt */;
+			productType = "com.apple.product-type.framework";
+		};
+		0F623B6B20ADF25DE20060F87BFF48A3 /* AzureIoTUtility */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44641AC56CFDBFA77647378964BCB11E /* Build configuration list for PBXNativeTarget "AzureIoTUtility" */;
+			buildPhases = (
+				4C6D494FFD4407CDAEF685FD9E88A4F3 /* Headers */,
+				C5B7CE951B2C90FFB0F7CCD86EEC419A /* Copy azure_c_shared_utility Public Headers */,
+				2EBF1E929C5A82B8AAD59683CE803010 /* Copy . Public Headers */,
+				498111A3C73E5A05197A71B801B54B7C /* Sources */,
+				CC403D8D035B9EFCA446A5CDC33B857D /* Frameworks */,
+				96619541DC1B87B4419BCF859F6BE1DE /* Resources */,
+				4ECF78140AA2503CF30B7E18C19BC28D /* Create Symlinks to Header Folders */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4AD03DEA45CB1361D7548657E5889735 /* PBXTargetDependency */,
+				4EF8CE5E8DEB7AF57DF467BE18FE3008 /* PBXTargetDependency */,
+			);
+			name = AzureIoTUtility;
+			productName = AzureIoTUtility;
+			productReference = DF72FCB9046DA75B164B325720F6156E /* AzureIoTUtility */;
+			productType = "com.apple.product-type.framework";
+		};
+		ACFD7C5858C75CBF8C3916F95B9B855A /* Pods-Task3 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 913E6431DCD8F11E59D2DFC8BBB78875 /* Build configuration list for PBXNativeTarget "Pods-Task3" */;
+			buildPhases = (
+				96406777FE0438A479D26601D5EBDEFE /* Headers */,
+				C6C4EAAB5518F4B2E06A84A178EE409D /* Sources */,
+				553ECF5C0D1B6A049142D034E846E7F2 /* Frameworks */,
+				25ED3E12066233735537F3763617DD69 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCE491DDCE1790EF1E832A8AD39E8851 /* PBXTargetDependency */,
+				A82C9BBF07362393BB4824E72A46D280 /* PBXTargetDependency */,
+				79DCE75DAD1A60078D6105B1B7E12659 /* PBXTargetDependency */,
+				D06F1102B39B976A0C1290B076503A64 /* PBXTargetDependency */,
+			);
+			name = "Pods-Task3";
+			productName = Pods_Task3;
+			productReference = E166CB3D5313CB364AC60C0C51FA443E /* Pods-Task3 */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 32D7C54E57210D3FCCDE067F44C06BDF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0BD06B5E55D97C27F3898036A0B737B0 /* AzureIoTuMqtt */,
+				0F623B6B20ADF25DE20060F87BFF48A3 /* AzureIoTUtility */,
+				D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */,
+				33A34AAD0DA2A9C4BF04322A631A7795 /* AzureuMockC */,
+				ACFD7C5858C75CBF8C3916F95B9B855A /* Pods-Task3 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		25ED3E12066233735537F3763617DD69 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7B7DAEF906BCBE1AF12B1FB55B2D4C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		96619541DC1B87B4419BCF859F6BE1DE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4ECF78140AA2503CF30B7E18C19BC28D /* Create Symlinks to Header Folders */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Create Symlinks to Header Folders";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$CONFIGURATION_BUILD_DIR/$WRAPPER_NAME\" || exit 1\nif [ ! -d Versions ]; then\n  # Not a versioned framework, so no need to do anything\n  exit 0\nfi\n\npublic_path=\"${PUBLIC_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$public_path\" ]; then\n  ln -fs \"${PUBLIC_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$public_path\"\nfi\n\nprivate_path=\"${PRIVATE_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$private_path\" ]; then\n  ln -fs \"${PRIVATE_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$private_path\"\nfi\n";
+		};
+		FD7EFD73A8DB91B3407E43602E745174 /* Create Symlinks to Header Folders */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Create Symlinks to Header Folders";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "cd \"$CONFIGURATION_BUILD_DIR/$WRAPPER_NAME\" || exit 1\nif [ ! -d Versions ]; then\n  # Not a versioned framework, so no need to do anything\n  exit 0\nfi\n\npublic_path=\"${PUBLIC_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$public_path\" ]; then\n  ln -fs \"${PUBLIC_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$public_path\"\nfi\n\nprivate_path=\"${PRIVATE_HEADERS_FOLDER_PATH#$CONTENTS_FOLDER_PATH/}\"\nif [ ! -f \"$private_path\" ]; then\n  ln -fs \"${PRIVATE_HEADERS_FOLDER_PATH#$WRAPPER_NAME/}\" \"$private_path\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		498111A3C73E5A05197A71B801B54B7C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B121321E32E567ADC80F803D5C692F03 /* agenttime.c in Sources */,
+				001F78F20B45A722264D237B472279BA /* azure_base32.c in Sources */,
+				DAE2932BB04DB9F71B86B2855C405D24 /* azure_base64.c in Sources */,
+				467E7762CDDAD601F9AB48E7C4E034ED /* AzureIoTUtility-dummy.m in Sources */,
+				6235E482FCC67E4F7F7BB59D75C78E47 /* buffer.c in Sources */,
+				10DCE72C791B70B00DA13FD48767A603 /* connection_string_parser.c in Sources */,
+				8A56A15F87C0B2ABC35F169D9DC3FCD8 /* consolelogger.c in Sources */,
+				528C40915E70B8907D04106C1EE8BBD2 /* constbuffer.c in Sources */,
+				76118A806D5A6ACEA99F92AFD901FC09 /* constbuffer_array.c in Sources */,
+				73295DCA9808B8B48626E8E2DEC5E128 /* constbuffer_array_batcher.c in Sources */,
+				5F4D13C4BCD097A9AA8306B857E90E7A /* constmap.c in Sources */,
+				872EAB51912C4E6032F00B305E221956 /* crt_abstractions.c in Sources */,
+				AB0BC3415B7A7E61DC4A23FCE6C1C653 /* dns_resolver_sync.c in Sources */,
+				F70CF4C83400678577FFF4B0FD3C9176 /* doublylinkedlist.c in Sources */,
+				52A77EA262AC27EC99A77EC7E01AED14 /* gb_rand.c in Sources */,
+				06845BFA0D9A3741CE6C47888C216734 /* gb_stdio.c in Sources */,
+				CC1137FFABEF144C8ED373521CF8536B /* gb_time.c in Sources */,
+				37CE6FCFB89ECAD9EBB24BDDF1E76ABD /* hmac.c in Sources */,
+				34BAE8493EDE8049BC29117628299324 /* hmacsha256.c in Sources */,
+				09C731C410A46329D2E74BD83034A72D /* http_proxy_io.c in Sources */,
+				9379FD030CD97973870BE7C524735913 /* httpapi_compact.c in Sources */,
+				0BCB88D8C0912771C62683814013FAAB /* httpapiex.c in Sources */,
+				9A4A8453C86B90F93978FF50250198B0 /* httpapiexsas.c in Sources */,
+				B8FE600EA5D63A9E8E08450DFC58C50D /* httpheaders.c in Sources */,
+				DCD7C3051362B780404E612C3358A58E /* linux_time.c in Sources */,
+				9B41FD7B96689EA8F089B332F78FA2C0 /* lock_pthreads.c in Sources */,
+				3A7374E265DFC7E48969591F8BC78C88 /* map.c in Sources */,
+				6E21EF8B0A87FCE299636B9AD04A047A /* memory_data.c in Sources */,
+				061AB2001237A8FFB9F7B6F159F9C687 /* optionhandler.c in Sources */,
+				DD891CE0F81556383071C3387D1801C2 /* platform_appleios.c in Sources */,
+				6EAEE20B1D9B3159992EB754488926FF /* sastoken.c in Sources */,
+				CF80A7A93E9416E3FF9557AB69088FFA /* sha1.c in Sources */,
+				6CDC1E2A936BA73262BBBC0EC11BAE52 /* sha224.c in Sources */,
+				2984A82E691926282201E23A476703F4 /* sha384-512.c in Sources */,
+				9036251D176A56E164567521F772973C /* singlylinkedlist.c in Sources */,
+				42DB49A977004E23C7EB6468B5C32B56 /* string_token.c in Sources */,
+				E2DC66142AEB2D630C056D2957EE14B2 /* string_tokenizer.c in Sources */,
+				302463A3D9ED83EECBC8F6E6E560A8E0 /* strings.c in Sources */,
+				846B6E10CF7BB325FB2EE86A69A447EC /* threadapi_pthreads.c in Sources */,
+				DC0A7199F41680888D6F3B813C4FF610 /* tickcounter_linux.c in Sources */,
+				2FB2136BAF52B31F319A1E1B038A2771 /* tlsio_appleios.c in Sources */,
+				17B52330E52405127BA18B0B431B3C51 /* tlsio_options.c in Sources */,
+				ED2DE81BBD55163865935790447390CC /* uniqueid_linux.c in Sources */,
+				506DADDB231195922727D2FAB7CEC688 /* urlencode.c in Sources */,
+				5FC986E6FD418B238F35A29365982772 /* usha.c in Sources */,
+				B899E8FC2D3FDC3F1F1CEA5E9497B7D7 /* utf8_checker.c in Sources */,
+				2144BA7E34CEA004DA8D2CDB70752605 /* uuid.c in Sources */,
+				DD0E1BD3E16674172577AC26BCEF4D7B /* uws_client.c in Sources */,
+				E6AF8EDBCE70AFCBA043E042E33EA423 /* uws_frame_encoder.c in Sources */,
+				11EA7729149707FB7E126CE24C79A8A9 /* vector.c in Sources */,
+				97D34F201F9B56662C5F8813837B7984 /* ws_url.c in Sources */,
+				B859048580CDEE6689E63A2AC13D8EE8 /* wsio.c in Sources */,
+				C9725F4CB2107C616C5BF53F015E023D /* xio.c in Sources */,
+				F89C537DB37CAE6CD16229042F5FB699 /* xlogging.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7435CB0A3A1C54B1B2B19710E76104E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E45BEF646683B2D69C5EEF8FAB2ACA71 /* AzureIoTuMqtt-dummy.m in Sources */,
+				6432211142ADBA6E9ED35EFB9050C01B /* mqtt_client.c in Sources */,
+				395EB09AF0E8910884EDAF1B7F29986E /* mqtt_codec.c in Sources */,
+				D375A603789C2A74D1B088C2FF078D0F /* mqtt_message.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6C4EAAB5518F4B2E06A84A178EE409D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B213A78FC431FA6D2C1A9D7C233DD84 /* Pods-Task3-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2555BFE0AF069227B30040EF689F8EEC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureMacroUtils;
+			target = D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */;
+			targetProxy = AED81B5E0688FBE82CD2043BEF7774B1 /* PBXContainerItemProxy */;
+		};
+		388E19A443573DD9CA54342037FE389B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureIoTUtility;
+			target = 0F623B6B20ADF25DE20060F87BFF48A3 /* AzureIoTUtility */;
+			targetProxy = 8EC506D5259E48403EAC224F6609B1A3 /* PBXContainerItemProxy */;
+		};
+		4AD03DEA45CB1361D7548657E5889735 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureMacroUtils;
+			target = D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */;
+			targetProxy = B958DABF302AE37F5432CFBCF814338A /* PBXContainerItemProxy */;
+		};
+		4EF8CE5E8DEB7AF57DF467BE18FE3008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureuMockC;
+			target = 33A34AAD0DA2A9C4BF04322A631A7795 /* AzureuMockC */;
+			targetProxy = 8071C65A0A83B3B6F7AC8B630D22FC88 /* PBXContainerItemProxy */;
+		};
+		74550B3D34E8E6D420B3D0F574560F30 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureMacroUtils;
+			target = D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */;
+			targetProxy = 83016DD701DD8485243799F910BAC067 /* PBXContainerItemProxy */;
+		};
+		79DCE75DAD1A60078D6105B1B7E12659 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureMacroUtils;
+			target = D1622A3A18403322156C6932098E1E28 /* AzureMacroUtils */;
+			targetProxy = 9F910C1F1CFD806E79560D72CB7D3EF0 /* PBXContainerItemProxy */;
+		};
+		A82C9BBF07362393BB4824E72A46D280 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureIoTuMqtt;
+			target = 0BD06B5E55D97C27F3898036A0B737B0 /* AzureIoTuMqtt */;
+			targetProxy = 139D11455AB6C6A3372A85FEAEA7B342 /* PBXContainerItemProxy */;
+		};
+		D06F1102B39B976A0C1290B076503A64 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureuMockC;
+			target = 33A34AAD0DA2A9C4BF04322A631A7795 /* AzureuMockC */;
+			targetProxy = A709B62359424599BE3ACD109DC37FCD /* PBXContainerItemProxy */;
+		};
+		D923C35DFACB95AE1279D4A28A6FBEBD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureuMockC;
+			target = 33A34AAD0DA2A9C4BF04322A631A7795 /* AzureuMockC */;
+			targetProxy = 3787AAFC55095194AD80BD1CAA3E7F41 /* PBXContainerItemProxy */;
+		};
+		DCE491DDCE1790EF1E832A8AD39E8851 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AzureIoTUtility;
+			target = 0F623B6B20ADF25DE20060F87BFF48A3 /* AzureIoTUtility */;
+			targetProxy = 70CD2F71E0EC516C8D2BA5EA8C6DDB19 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		131F40EFB180910C1280AC8C0537F6E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 78B9D0B1EFCBB8CDD64B2BEE4F9684F5 /* AzureuMockC.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3F591C7A2D08F728C262ED7972A8AC07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		3FFBC342453E7A96C167586B1A9123A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0E5495174461D65BDF504FD85168FDC /* AzureIoTUtility.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/AzureIoTUtility/AzureIoTUtility-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/AzureIoTUtility/AzureIoTUtility-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/AzureIoTUtility/AzureIoTUtility.modulemap";
+				PRODUCT_MODULE_NAME = AzureIoTUtility;
+				PRODUCT_NAME = AzureIoTUtility;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8144741D92872B7F6F467AA6CEBD1012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61436484F8231266A43F362C5236A4D0 /* AzureMacroUtils.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		829C118D2866841E11E82A46FEEAA0B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5971F06DFE78FA13DBC4A960A6CEDA5C /* AzureIoTuMqtt.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt.modulemap";
+				PRODUCT_MODULE_NAME = AzureIoTuMqtt;
+				PRODUCT_NAME = AzureIoTuMqtt;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		829C7C8758B6D7F5FC23BEFA2311FA4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA917ADF070147907E860FACB2B8CB05 /* AzureIoTUtility.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/AzureIoTUtility/AzureIoTUtility-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/AzureIoTUtility/AzureIoTUtility-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/AzureIoTUtility/AzureIoTUtility.modulemap";
+				PRODUCT_MODULE_NAME = AzureIoTUtility;
+				PRODUCT_NAME = AzureIoTUtility;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8C40EC7D5011E4A2513F21516D86411C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 104106EB6A7C7D63DD0E1F89ABB1C9E7 /* AzureMacroUtils.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8C93BA6437E4C74F46F0B5B06C306458 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7DF68D85BC5210DB5B4629BF5D38A564 /* Pods-Task3.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Task3/Pods-Task3-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Task3/Pods-Task3.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A4D3BFBDC34DBFE6BD5624C746F22880 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5ABCB421C352A0D24ECFA3B948AE6535 /* AzureuMockC.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B89E1A6A041D1B43B048D058C32F2AEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 216CAF0685808F5A4D881D27B7347533 /* AzureIoTuMqtt.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/AzureIoTuMqtt/AzureIoTuMqtt.modulemap";
+				PRODUCT_MODULE_NAME = AzureIoTuMqtt;
+				PRODUCT_NAME = AzureIoTuMqtt;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		DD0168E8D2AF1764F8D0AA1B7BA38957 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		E66C3B92EA398C5B0406B3C21B884FEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D55AA2DBFF94B269FFC7D4E67F6B975 /* Pods-Task3.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-Task3/Pods-Task3-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Task3/Pods-Task3.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0DF2EE5F125C1488B3DF97997A7FE0CE /* Build configuration list for PBXAggregateTarget "AzureMacroUtils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C40EC7D5011E4A2513F21516D86411C /* Debug */,
+				8144741D92872B7F6F467AA6CEBD1012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0E953EA5301734BDE4E083C0484644A9 /* Build configuration list for PBXNativeTarget "AzureIoTuMqtt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				829C118D2866841E11E82A46FEEAA0B3 /* Debug */,
+				B89E1A6A041D1B43B048D058C32F2AEC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44641AC56CFDBFA77647378964BCB11E /* Build configuration list for PBXNativeTarget "AzureIoTUtility" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FFBC342453E7A96C167586B1A9123A8 /* Debug */,
+				829C7C8758B6D7F5FC23BEFA2311FA4D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0168E8D2AF1764F8D0AA1B7BA38957 /* Debug */,
+				3F591C7A2D08F728C262ED7972A8AC07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		913E6431DCD8F11E59D2DFC8BBB78875 /* Build configuration list for PBXNativeTarget "Pods-Task3" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C93BA6437E4C74F46F0B5B06C306458 /* Debug */,
+				E66C3B92EA398C5B0406B3C21B884FEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		97DBEFF1E18E936E47B5EE1244F6A420 /* Build configuration list for PBXAggregateTarget "AzureuMockC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4D3BFBDC34DBFE6BD5624C746F22880 /* Debug */,
+				131F40EFB180910C1280AC8C0537F6E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
